@@ -1,8 +1,13 @@
 {
-  "ran": "2026-11-25T11:55:11.408Z",
-  "passed": 47,
+  "ran": "2026-12-01T09:10:19.258Z",
+  "passed": 52,
   "failed": 0,
   "results": [
+    {
+      "name": "every page is pre-rendered HTML (h1, content, schema without JavaScript)",
+      "ok": true,
+      "detail": ""
+    },
     {
       "name": "page /",
       "ok": true,
@@ -154,6 +159,26 @@
       "detail": "h1=1 title=\"Your form did not send | Aviteus Healthc\""
     },
     {
+      "name": "page /resources/agency-vs-bank-vs-permanent-staff/",
+      "ok": true,
+      "detail": "h1=1 title=\"Agency vs Bank vs Permanent Care Staff |\""
+    },
+    {
+      "name": "page /resources/agency-staff-costs/",
+      "ok": true,
+      "detail": "h1=1 title=\"What Agency Care Staff Cost and Why | Av\""
+    },
+    {
+      "name": "page /resources/rgn-rmn-rnld-nurse-differences/",
+      "ok": true,
+      "detail": "h1=1 title=\"RGN vs RMN vs RNLD: Which Nurse? | Avite\""
+    },
+    {
+      "name": "page /resources/become-agency-healthcare-assistant/",
+      "ok": true,
+      "detail": "h1=1 title=\"How to Become an Agency HCA in the UK | \""
+    },
+    {
       "name": "no accessibility violations (axe, WCAG 2.2 AA)",
       "ok": true,
       "detail": ""
@@ -186,7 +211,7 @@
     {
       "name": "staff request sends and shows reference",
       "ok": true,
-      "detail": "AV-20261125-B5JXW"
+      "detail": "AV-20261201-845YN"
     },
     {
       "name": "registration sends",

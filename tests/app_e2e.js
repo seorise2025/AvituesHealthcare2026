@@ -25,6 +25,16 @@ const pause = (ms) => new Promise((r) => setTimeout(r, ms));
   // The contact test sends a bad email on purpose; the 400 it gets back is expected.
   page.on("console", (m) => { if (m.type() === "error" && !/status of 400/.test(m.text())) errors.push(m.text()); });
 
+  // 0. AI crawlers do not run JavaScript: the raw HTML of every page must already hold its content.
+  const empty = [];
+  for (const r of ROUTES) {
+    const raw = await (await fetch(BASE + r)).text();
+    const words = (raw.split("<main")[1] || "").split("</main>")[0].replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+    const utility = /^\/(thank-you|enquiry-problem)\//.test(r); // short noindex pages after a form
+    if (!/<h1[\s>]/.test(raw) || (!utility && words < 60) || !raw.includes('application/ld+json')) empty.push(`${r} (${words} words)`);
+  }
+  check("every page is pre-rendered HTML (h1, content, schema without JavaScript)", empty.length === 0, empty.join(", "));
+
   // 1. Every page loads directly by URL, has one h1, a title and a description.
   const linkTargets = new Set();
   let axeViolations = [];

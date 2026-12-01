@@ -6,7 +6,7 @@ import Seo from "@/components/Seo";
 export default function Home() {
   return (
     <>
-      <Seo title="Healthcare Staffing Agency for Care Providers | Aviteus" description="Agency nurses, carers and support workers for care homes, supported living and mental health services across the UK. Call 020 3488 8172, day or night." path="/" jsonLd={[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How quickly can you get someone to us?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the role, the time and where you are. A healthcare assistant in a well-connected town is far easier to find at short notice than an RMN in a rural area. Ring as early as you can, and we'll tell you honestly how it's looking."}}, {"@type": "Question", "name": "What does agency staff cost?", "acceptedAnswer": {"@type": "Answer", "text": "The hourly rate depends on the role, the time of day, the day of the week and how much notice you give. Nights, weekends and bank holidays cost more. We agree the rates with you in writing before anyone works a shift."}}, {"@type": "Question", "name": "Do we need to sign anything first?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, a short client agreement. An agency has to agree terms with you in writing before it supplies staff. Once it's in place, you can book one shift or a hundred."}}, {"@type": "Question", "name": "Where do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "We supply care services across the UK from our office in Harrow. Give us your postcode and we'll tell you who we have nearby."}}, {"@type": "Question", "name": "Can we have the same workers each time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, whenever they're free. Block booking is the most reliable way to keep the same people."}}]}]} />
+      <Seo title="Healthcare Staffing Agency for Care Providers | Aviteus" description="Agency nurses, carers and support workers for care homes, supported living and mental health services across the UK. Call 020 3488 8172, day or night." path="/" jsonLd={[{"@context": "https://schema.org", "@graph": [{"@type": "EmploymentAgency", "@id": "https://aviteushealthcare.co.uk/#organisation", "name": "Aviteus Healthcare", "legalName": "Aviteus Healthcare Ltd", "url": "https://aviteushealthcare.co.uk/", "logo": {"@id": "https://aviteushealthcare.co.uk/#logo"}, "image": {"@id": "https://aviteushealthcare.co.uk/#logo"}, "description": "Healthcare staffing agency supplying agency nurses, healthcare assistants, senior carers and support workers to care homes, supported living and mental health services.", "telephone": "+44 20 3488 8172", "email": "info@aviteushealthcare.co.uk", "foundingDate": "2021-04-15", "address": {"@type": "PostalAddress", "streetAddress": "Suite 5, 3rd Floor, Alpha House, 296 Kenton Road", "addressLocality": "Harrow", "addressRegion": "London", "postalCode": "HA3 8DD", "addressCountry": "GB"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.586254, "longitude": -0.308263}, "identifier": [{"@type": "PropertyValue", "propertyID": "Companies House company number", "value": "13337393"}, {"@type": "PropertyValue", "propertyID": "ICO registration number", "value": "ZB303299"}], "knowsAbout": ["Agency nursing", "Healthcare assistants", "Support workers", "Care home staffing", "Supported living staffing", "Mental health staffing", "Temporary staffing"], "sameAs": ["https://www.linkedin.com/company/aviteus-healthcare", "https://www.facebook.com/Aviteus-Healthcare-105692805507912", "https://www.instagram.com/aviteus_healthcare/", "https://find-and-update.company-information.service.gov.uk/company/13337393"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+44 20 3488 8172", "email": "info@aviteushealthcare.co.uk", "availableLanguage": "en-GB", "areaServed": "GB", "hoursAvailable": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "areaServed": {"@type": "Country", "name": "United Kingdom"}}, {"@type": "ImageObject", "@id": "https://aviteushealthcare.co.uk/#logo", "url": "https://aviteushealthcare.co.uk/images/logo.png", "contentUrl": "https://aviteushealthcare.co.uk/images/logo.png", "caption": "Aviteus Healthcare logo", "width": {"@type": "QuantitativeValue", "value": 454, "unitText": "px"}, "height": {"@type": "QuantitativeValue", "value": 236, "unitText": "px"}}, {"@type": "WebSite", "@id": "https://aviteushealthcare.co.uk/#website", "url": "https://aviteushealthcare.co.uk/", "name": "Aviteus Healthcare", "publisher": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "inLanguage": "en-GB"}, {"@type": "FAQPage", "@id": "https://aviteushealthcare.co.uk/#webpage", "url": "https://aviteushealthcare.co.uk/", "name": "Healthcare Staffing Agency for Care Providers | Aviteus", "description": "Agency nurses, carers and support workers for care homes, supported living and mental health services across the UK. Call 020 3488 8172, day or night.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://aviteushealthcare.co.uk/#website"}, "about": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "publisher": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "dateModified": "2026-12-01", "mainEntity": [{"@type": "Question", "name": "How quickly can you get someone to us?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the role, the time and your postcode. A healthcare assistant in a well-connected town is far easier to find at short notice than an RMN in a rural area. Ring 020 3488 8172 as early as you can and we will tell you honestly how it looks."}}, {"@type": "Question", "name": "What does agency staff cost?", "acceptedAnswer": {"@type": "Answer", "text": "The hourly rate depends on the role, the time and day of the shift, how much notice you give and where you are. Nights, weekends and bank holidays cost more. We agree rates with you in writing before anyone works a shift, as UK agency rules require."}}, {"@type": "Question", "name": "Do we need to sign anything first?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, a short client agreement. UK agency rules require terms to be agreed in writing before an agency supplies staff. It covers rates, how bookings and cancellations work, and any fee if you later employ a worker directly. Once it is signed you can book one shift or a hundred."}}, {"@type": "Question", "name": "Where do you cover?", "acceptedAnswer": {"@type": "Answer", "text": "We supply care services across England, Scotland, Wales and Northern Ireland from our office at Alpha House, 296 Kenton Road, Harrow. Tell us your postcode and we will tell you who we have nearby. Nurse cover in Scotland and Northern Ireland depends on local registration rules, so please call first."}}, {"@type": "Question", "name": "Can we have the same workers each time?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, whenever they are free. Block booking the same shifts in advance is the most reliable way to keep the same people, and it helps residents who find new faces unsettling. Tell us who has worked well for you and we will offer them your shifts first."}}]}]}]} />
       <section className="hero">
         <div className="container">
           <div>
@@ -49,6 +49,24 @@ export default function Home() {
               <p>Register once, then pick the shifts that suit you.</p>
             </div><Link to="/candidates/register/" className="path__link">Register with us</Link></li>
           </ul>
+        </div>
+      </section>
+      <section className="section section--answer" aria-label="Short answer">
+        <div className="container narrow">
+          <div className="answer-card" id="short-answer">
+            <p className="answer-card__label">Short answer</p>
+            <h2 className="answer-card__q">What does Aviteus Healthcare do?</h2>
+            <p className="answer-card__text">Aviteus Healthcare is a UK healthcare staffing agency based in Harrow, London. Since 2021 we have supplied agency nurses, healthcare assistants, senior carers and support workers to care homes, supported living and mental health services across the UK. Our staffing line, 020 3488 8172, is answered by a person 24 hours a day.</p>
+            <div className="takeaways">
+              <h3 className="takeaways__h">Key takeaways</h3>
+              <ul>
+                <li>Nurses (RGN, RMN, RNLD), healthcare assistants, senior carers and support workers</li>
+                <li>Same-day cover, shifts booked ahead and block bookings</li>
+                <li>Approved supplier on the HealthTrust Europe and NHS Wales frameworks</li>
+                <li>Workers never pay a fee to find work with us</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
       <section className="section">
@@ -245,31 +263,31 @@ export default function Home() {
             <details>
               <summary>How quickly can you get someone to us?</summary>
               <div>
-                <p>It depends on the role, the time and where you are. A healthcare assistant in a well-connected town is far easier to find at short notice than an RMN in a rural area. Ring as early as you can, and we'll tell you honestly how it's looking.</p>
+                <p>It depends on the role, the time and your postcode. A healthcare assistant in a well-connected town is far easier to find at short notice than an RMN in a rural area. Ring 020 3488 8172 as early as you can and we will tell you honestly how it looks.</p>
               </div>
             </details>
             <details>
               <summary>What does agency staff cost?</summary>
               <div>
-                <p>The hourly rate depends on the role, the time of day, the day of the week and how much notice you give. Nights, weekends and bank holidays cost more. We agree the rates with you in writing before anyone works a shift.</p>
+                <p>The hourly rate depends on the role, the time and day of the shift, how much notice you give and where you are. Nights, weekends and bank holidays cost more. We agree rates with you in writing before anyone works a shift, as UK agency rules require.</p>
               </div>
             </details>
             <details>
               <summary>Do we need to sign anything first?</summary>
               <div>
-                <p>Yes, a short client agreement. An agency has to agree terms with you in writing before it supplies staff. Once it's in place, you can book one shift or a hundred.</p>
+                <p>Yes, a short client agreement. UK agency rules require terms to be agreed in writing before an agency supplies staff. It covers rates, how bookings and cancellations work, and any fee if you later employ a worker directly. Once it is signed you can book one shift or a hundred.</p>
               </div>
             </details>
             <details>
               <summary>Where do you cover?</summary>
               <div>
-                <p>We supply care services across the UK from our office in Harrow. Give us your postcode and we'll tell you who we have nearby.</p>
+                <p>We supply care services across England, Scotland, Wales and Northern Ireland from our office at Alpha House, 296 Kenton Road, Harrow. Tell us your postcode and we will tell you who we have nearby. Nurse cover in Scotland and Northern Ireland depends on local registration rules, so please call first.</p>
               </div>
             </details>
             <details>
               <summary>Can we have the same workers each time?</summary>
               <div>
-                <p>Yes, whenever they're free. Block booking is the most reliable way to keep the same people.</p>
+                <p>Yes, whenever they are free.{" "}<Link to="/hire-staff/temporary-staffing/">Block booking</Link>{" "}the same shifts in advance is the most reliable way to keep the same people, and it helps residents who find new faces unsettling. Tell us who has worked well for you and we will offer them your shifts first.</p>
               </div>
             </details>
           </div>
@@ -289,6 +307,11 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <div className="page-updated">
+        <div className="container">
+          <p>Last updated{" "}<time dateTime="2026-12-01">1 December 2026</time>{" "}by the Aviteus Healthcare team.</p>
+        </div>
+      </div>
     </>
   );
 }

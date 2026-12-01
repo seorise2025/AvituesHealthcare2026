@@ -1,6 +1,27 @@
+# Aviteus Healthcare. Search engines and AI assistants are welcome to read
+# and cite this site. Only the timesheet download page is kept out of results.
+
 User-agent: *
 Allow: /
 Disallow: /candidates/timesheet/
 Disallow: /*?review=1
 
+# Named so their access is explicit, not just implied.
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /candidates/timesheet/
+
 Sitemap: https://aviteushealthcare.co.uk/sitemap.xml
+# A plain-text map for AI assistants: https://aviteushealthcare.co.uk/llms.txt

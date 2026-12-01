@@ -38,6 +38,8 @@ export default function Seo({ title, description, path, noindex, jsonLd }: Props
     }
     canon.href = url;
 
+    // Drop the schema written in by the pre-render (or by the previous page) first.
+    document.head.querySelectorAll('script[type="application/ld+json"][data-page]').forEach((s) => s.remove());
     const added = (jsonLd || []).map((data) => {
       const s = document.createElement("script");
       s.type = "application/ld+json";

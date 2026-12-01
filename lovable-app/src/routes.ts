@@ -32,5 +32,9 @@ export const routes = [
   { path: "/thank-you/candidate/", Component: lazy(() => import("@/pages/ThankYouRegister")) },
   { path: "/thank-you/message/", Component: lazy(() => import("@/pages/ThankYouMessage")) },
   { path: "/enquiry-problem/", Component: lazy(() => import("@/pages/FormProblem")) },
+  { path: "/resources/agency-vs-bank-vs-permanent-staff/", Component: lazy(() => import("@/pages/GuideAgencyVsBank")) },
+  { path: "/resources/agency-staff-costs/", Component: lazy(() => import("@/pages/GuideAgencyCosts")) },
+  { path: "/resources/rgn-rmn-rnld-nurse-differences/", Component: lazy(() => import("@/pages/GuideNurseTypes")) },
+  { path: "/resources/become-agency-healthcare-assistant/", Component: lazy(() => import("@/pages/GuideBecomeHca")) },
 ];
 export const NotFound = lazy(() => import("@/pages/NotFound"));

@@ -1,0 +1,1136 @@
+{
+  "dist": "dist/qa",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Healthcare Staffing Agency for Care Providers | Aviteus",
+      "title_len": 55,
+      "description_len": 150,
+      "h1": [
+        "Agency nurses and care staff, wherever you are in the UK"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 1359,
+      "schema": [
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 16,
+      "links_in_content": 31,
+      "links_in_any": 34,
+      "depth": 0,
+      "canonical": "https://aviteushealthcare.co.uk/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Navigational + commercial (brand, 'healthcare staffing agency')"
+    },
+    {
+      "path": "/about-us/",
+      "title": "About Aviteus Healthcare | Staffing Agency in Harrow",
+      "title_len": 52,
+      "description_len": 152,
+      "h1": [
+        "About Aviteus Healthcare"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 814,
+      "schema": [
+        "AboutPage",
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 5,
+      "links_in_content": 2,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/about-us/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Navigational/trust (who is Aviteus)"
+    },
+    {
+      "path": "/accessibility/",
+      "title": "Accessibility Statement | Aviteus Healthcare",
+      "title_len": 44,
+      "description_len": 113,
+      "h1": [
+        "Accessibility statement"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 293,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "ImageObject",
+        "ListItem",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 1,
+      "links_in_content": 1,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/accessibility/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Legal"
+    },
+    {
+      "path": "/candidates/",
+      "title": "Healthcare Agency Work for HCAs & Nurses | Aviteus",
+      "title_len": 50,
+      "description_len": 145,
+      "h1": [
+        "Agency work in care, on your terms"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 736,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 9,
+      "links_in_content": 9,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/candidates/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial, worker side ('care agency jobs')"
+    },
+    {
+      "path": "/candidates/register/",
+      "title": "Register With a Healthcare Agency | Aviteus Healthcare",
+      "title_len": 54,
+      "description_len": 146,
+      "h1": [
+        "Register with Aviteus"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 749,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 5,
+      "links_in_content": 10,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/candidates/register/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Transactional, worker side (registration form)"
+    },
+    {
+      "path": "/candidates/timesheet/",
+      "title": "Timesheets for Aviteus Workers | Aviteus Healthcare",
+      "title_len": 51,
+      "description_len": 86,
+      "h1": [
+        "Timesheets"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 92,
+      "schema": [
+        "EmploymentAgency",
+        "ImageObject",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 3,
+      "links_in_content": 2,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/candidates/timesheet/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": false,
+      "intent": "Navigational (existing workers)"
+    },
+    {
+      "path": "/compliance/",
+      "title": "Agency Staff Compliance & Vetting | Aviteus Healthcare",
+      "title_len": 54,
+      "description_len": 152,
+      "h1": [
+        "Registrations and policies"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 488,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 5,
+      "links_in_content": 6,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/compliance/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial investigation (trust, registrations)"
+    },
+    {
+      "path": "/contact-us/",
+      "title": "Contact Aviteus Healthcare | 020 3488 8172 | Harrow",
+      "title_len": 51,
+      "description_len": 148,
+      "h1": [
+        "Contact us"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 620,
+      "schema": [
+        "BreadcrumbList",
+        "ContactPage",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 7,
+      "links_in_content": 3,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/contact-us/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Navigational/local (phone, address)"
+    },
+    {
+      "path": "/cookie-policy/",
+      "title": "Cookie Notice | Aviteus Healthcare",
+      "title_len": 34,
+      "description_len": 112,
+      "h1": [
+        "Cookie notice"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 165,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "ImageObject",
+        "ListItem",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 2,
+      "links_in_content": 1,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/cookie-policy/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Legal"
+    },
+    {
+      "path": "/enquiry-problem/",
+      "title": "Your form did not send | Aviteus Healthcare",
+      "title_len": 43,
+      "description_len": 41,
+      "h1": [
+        "Sorry, your form did not send."
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 86,
+      "schema": [
+        "EmploymentAgency",
+        "ImageObject",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 3,
+      "links_in_content": 0,
+      "links_in_any": 0,
+      "depth": null,
+      "canonical": "https://aviteushealthcare.co.uk/enquiry-problem/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": false,
+      "intent": "Utility (noindex)"
+    },
+    {
+      "path": "/hire-staff/",
+      "title": "Healthcare Staffing Services | Aviteus Healthcare",
+      "title_len": 49,
+      "description_len": 138,
+      "h1": [
+        "Staffing for care providers"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 737,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "Service",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 12,
+      "links_in_content": 12,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/hire-staff/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial (compare services, cost factors)"
+    },
+    {
+      "path": "/hire-staff/emergency-cover/",
+      "title": "Urgent & Same-Day Care Staff Cover | Aviteus Healthcare",
+      "title_len": 55,
+      "description_len": 127,
+      "h1": [
+        "Short of staff today or tonight"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 774,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "Service",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 7,
+      "links_in_content": 4,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/hire-staff/emergency-cover/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Transactional, urgent ('emergency care staff today')"
+    },
+    {
+      "path": "/hire-staff/nursing-staff/",
+      "title": "Nursing Agency: RGN, RMN & RNLD Nurses | Aviteus",
+      "title_len": 48,
+      "description_len": 144,
+      "h1": [
+        "Agency nurses for care and mental health services"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 666,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "Service",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 8,
+      "links_in_content": 5,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/hire-staff/nursing-staff/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial ('agency nurses for care homes')"
+    },
+    {
+      "path": "/hire-staff/temporary-staffing/",
+      "title": "Temporary Healthcare Staffing & Block Bookings | Aviteus",
+      "title_len": 56,
+      "description_len": 145,
+      "h1": [
+        "Temporary staff, booked before the gap becomes a crisis"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 686,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "Service",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 6,
+      "links_in_content": 9,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/hire-staff/temporary-staffing/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial ('temporary care staff', block booking)"
+    },
+    {
+      "path": "/jobs/",
+      "title": "Healthcare Agency Jobs: HCA, Support & Nurse | Aviteus",
+      "title_len": 54,
+      "description_len": 134,
+      "h1": [
+        "The roles we recruit for"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 440,
+      "schema": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 8,
+      "links_in_content": 5,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/jobs/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial, worker side (roles)"
+    },
+    {
+      "path": "/jobs/healthcare-assistant/",
+      "title": "Healthcare Assistant Jobs | Agency HCA Work | Aviteus",
+      "title_len": 53,
+      "description_len": 156,
+      "h1": [
+        "Agency healthcare assistant work"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 619,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 7,
+      "links_in_content": 4,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/jobs/healthcare-assistant/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial/informational ('agency HCA jobs', 'HCA duties')"
+    },
+    {
+      "path": "/jobs/registered-nurse/",
+      "title": "Agency Nurse Jobs | RGN, RMN & RNLD Shifts | Aviteus",
+      "title_len": 52,
+      "description_len": 133,
+      "h1": [
+        "Agency nursing with Aviteus"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 557,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 6,
+      "links_in_content": 4,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/jobs/registered-nurse/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial/informational ('agency nurse jobs')"
+    },
+    {
+      "path": "/jobs/support-worker/",
+      "title": "Support Worker Jobs | Agency Work | Aviteus Healthcare",
+      "title_len": 54,
+      "description_len": 156,
+      "h1": [
+        "Agency support worker jobs"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 626,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 7,
+      "links_in_content": 3,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/jobs/support-worker/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial/informational ('agency support worker jobs')"
+    },
+    {
+      "path": "/privacy-policy/",
+      "title": "Privacy Notice | Aviteus Healthcare",
+      "title_len": 35,
+      "description_len": 133,
+      "h1": [
+        "Privacy notice"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 866,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "ImageObject",
+        "ListItem",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 2,
+      "links_in_content": 5,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/privacy-policy/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Legal"
+    },
+    {
+      "path": "/request-staff/",
+      "title": "Request Healthcare Staff | Aviteus Healthcare",
+      "title_len": 45,
+      "description_len": 138,
+      "h1": [
+        "Request staff"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 379,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "ImageObject",
+        "ListItem",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 2,
+      "links_in_content": 15,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/request-staff/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Transactional (form)"
+    },
+    {
+      "path": "/resources/",
+      "title": "Guides for Care Managers and Care Workers | Aviteus",
+      "title_len": 51,
+      "description_len": 125,
+      "h1": [
+        "Guides"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 378,
+      "schema": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "EmploymentAgency",
+        "ImageObject",
+        "ListItem",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 8,
+      "links_in_content": 8,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/resources/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Informational hub"
+    },
+    {
+      "path": "/resources/agency-registration-documents/",
+      "title": "Documents to Join a Care Agency (2026) | Aviteus",
+      "title_len": 48,
+      "description_len": 153,
+      "h1": [
+        "Documents you need to join a care agency."
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 739,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 5,
+      "links_in_content": 10,
+      "links_in_any": 10,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Informational ('documents needed for care agency')"
+    },
+    {
+      "path": "/resources/agency-staff-costs/",
+      "title": "What Agency Care Staff Cost and Why | Aviteus",
+      "title_len": 45,
+      "description_len": 155,
+      "h1": [
+        "What agency care staff cost, and what drives the price"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 918,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 6,
+      "links_in_content": 6,
+      "links_in_any": 6,
+      "depth": 2,
+      "canonical": "https://aviteushealthcare.co.uk/resources/agency-staff-costs/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "?"
+    },
+    {
+      "path": "/resources/agency-vs-bank-vs-permanent-staff/",
+      "title": "Agency vs Bank vs Permanent Care Staff | Aviteus",
+      "title_len": 48,
+      "description_len": 148,
+      "h1": [
+        "Agency, bank or permanent staff: which is right for your service?"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 923,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 6,
+      "links_in_content": 5,
+      "links_in_any": 5,
+      "depth": 2,
+      "canonical": "https://aviteushealthcare.co.uk/resources/agency-vs-bank-vs-permanent-staff/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "?"
+    },
+    {
+      "path": "/resources/become-agency-healthcare-assistant/",
+      "title": "How to Become an Agency HCA in the UK | Aviteus",
+      "title_len": 47,
+      "description_len": 148,
+      "h1": [
+        "How to become an agency healthcare assistant in the UK"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 844,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "HowTo",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 5,
+      "links_in_content": 7,
+      "links_in_any": 7,
+      "depth": 2,
+      "canonical": "https://aviteushealthcare.co.uk/resources/become-agency-healthcare-assistant/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "?"
+    },
+    {
+      "path": "/resources/checks-before-booking-agency-staff/",
+      "title": "Checks Before Booking Agency Care Staff | Aviteus",
+      "title_len": 49,
+      "description_len": 155,
+      "h1": [
+        "What to check before you book agency staff."
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 828,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 6,
+      "links_in_content": 8,
+      "links_in_any": 8,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Informational ('checks before using agency staff')"
+    },
+    {
+      "path": "/resources/plan-for-staff-shortages/",
+      "title": "Planning for Care Staff Shortages | Aviteus Healthcare",
+      "title_len": 54,
+      "description_len": 125,
+      "h1": [
+        "How to plan for sudden staff shortages."
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 617,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 6,
+      "links_in_content": 4,
+      "links_in_any": 4,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/resources/plan-for-staff-shortages/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Informational ('care home staff shortage plan')"
+    },
+    {
+      "path": "/resources/rgn-rmn-rnld-nurse-differences/",
+      "title": "RGN vs RMN vs RNLD: Which Nurse? | Aviteus",
+      "title_len": 42,
+      "description_len": 143,
+      "h1": [
+        "RGN, RMN or RNLD: which nurse does your service need?"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 680,
+      "schema": [
+        "Article",
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 6,
+      "links_in_content": 6,
+      "links_in_any": 6,
+      "depth": 2,
+      "canonical": "https://aviteushealthcare.co.uk/resources/rgn-rmn-rnld-nurse-differences/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "?"
+    },
+    {
+      "path": "/sectors/care-homes/",
+      "title": "Care Home Staffing Agency | Nurses & Carers | Aviteus",
+      "title_len": 53,
+      "description_len": 148,
+      "h1": [
+        "Agency staff for care and nursing homes"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 711,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "Service",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 7,
+      "links_in_content": 2,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/sectors/care-homes/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial ('care home agency staff')"
+    },
+    {
+      "path": "/sectors/mental-health/",
+      "title": "Mental Health Staffing Agency | RMNs & HCAs | Aviteus",
+      "title_len": 53,
+      "description_len": 137,
+      "h1": [
+        "Staff for mental health services"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 573,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "Service",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 7,
+      "links_in_content": 4,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/sectors/mental-health/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial ('RMN agency', 'mental health HCA agency')"
+    },
+    {
+      "path": "/sectors/supported-living/",
+      "title": "Supported Living Staffing Agency | Aviteus Healthcare",
+      "title_len": 53,
+      "description_len": 155,
+      "h1": [
+        "Support workers for supported living services"
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 641,
+      "schema": [
+        "BreadcrumbList",
+        "EmploymentAgency",
+        "FAQPage",
+        "ImageObject",
+        "ListItem",
+        "Question",
+        "Service",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 6,
+      "links_in_content": 2,
+      "links_in_any": 34,
+      "depth": 1,
+      "canonical": "https://aviteushealthcare.co.uk/sectors/supported-living/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": true,
+      "intent": "Commercial ('supported living support workers agency')"
+    },
+    {
+      "path": "/thank-you/candidate/",
+      "title": "Thanks for registering | Aviteus Healthcare",
+      "title_len": 43,
+      "description_len": 32,
+      "h1": [
+        "Thanks. We have your details."
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 75,
+      "schema": [
+        "EmploymentAgency",
+        "ImageObject",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 1,
+      "links_in_content": 0,
+      "links_in_any": 0,
+      "depth": null,
+      "canonical": "https://aviteushealthcare.co.uk/thank-you/candidate/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": false,
+      "intent": "Utility (noindex)"
+    },
+    {
+      "path": "/thank-you/employer/",
+      "title": "Request received | Aviteus Healthcare",
+      "title_len": 37,
+      "description_len": 41,
+      "h1": [
+        "We have your request."
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 74,
+      "schema": [
+        "EmploymentAgency",
+        "ImageObject",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 2,
+      "links_in_content": 0,
+      "links_in_any": 0,
+      "depth": null,
+      "canonical": "https://aviteushealthcare.co.uk/thank-you/employer/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": false,
+      "intent": "Utility (noindex)"
+    },
+    {
+      "path": "/thank-you/message/",
+      "title": "Message sent | Aviteus Healthcare",
+      "title_len": 33,
+      "description_len": 32,
+      "h1": [
+        "Message sent."
+      ],
+      "h1_count": 1,
+      "heading_skips": [],
+      "words": 32,
+      "schema": [
+        "EmploymentAgency",
+        "ImageObject",
+        "WebPage",
+        "WebSite"
+      ],
+      "schema_errors": [],
+      "links_out_content": 1,
+      "links_in_content": 0,
+      "links_in_any": 0,
+      "depth": null,
+      "canonical": "https://aviteushealthcare.co.uk/thank-you/message/",
+      "robots": "noindex,nofollow",
+      "imgs_no_alt": 0,
+      "imgs_no_dims": 0,
+      "has_updated_date": false,
+      "intent": "Utility (noindex)"
+    }
+  ],
+  "issues": [
+    [
+      "No visible 'Last updated' date",
+      "/candidates/timesheet/",
+      ""
+    ],
+    [
+      "Orphan page",
+      "/enquiry-problem/",
+      ""
+    ],
+    [
+      "More than 3 clicks from home",
+      "/enquiry-problem/",
+      "None"
+    ],
+    [
+      "Orphan page",
+      "/thank-you/candidate/",
+      ""
+    ],
+    [
+      "More than 3 clicks from home",
+      "/thank-you/candidate/",
+      "None"
+    ],
+    [
+      "Orphan page",
+      "/thank-you/employer/",
+      ""
+    ],
+    [
+      "More than 3 clicks from home",
+      "/thank-you/employer/",
+      "None"
+    ],
+    [
+      "Orphan page",
+      "/thank-you/message/",
+      ""
+    ],
+    [
+      "More than 3 clicks from home",
+      "/thank-you/message/",
+      "None"
+    ]
+  ]
+}

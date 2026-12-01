@@ -1,5 +1,5 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import { BrowserRouter, HashRouter, MemoryRouter } from "react-router-dom";
 import App from "./App";
 import "./styles/site.css";
@@ -15,10 +15,21 @@ const framed = (() => {
 })();
 const Router = import.meta.env.MODE !== "clientpreview" ? BrowserRouter : framed ? MemoryRouter : HashRouter;
 
-createRoot(document.getElementById("root")!).render(
+const app = (
   <StrictMode>
     <Router>
       <App />
     </Router>
-  </StrictMode>,
+  </StrictMode>
 );
+const root = document.getElementById("root")!;
+const here = window.location.pathname.replace(/\/?$/, "/");
+// Pre-rendered pages arrive with their HTML in place: hydrate them, but only if the
+// HTML is for this address. Otherwise (for example a host serving index.html for an
+// unknown URL) start fresh.
+if (root.dataset.route === here && import.meta.env.MODE !== "clientpreview") {
+  hydrateRoot(root, app);
+} else {
+  root.textContent = "";
+  createRoot(root).render(app);
+}

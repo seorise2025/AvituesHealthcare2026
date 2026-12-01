@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="container">
           <div className="footer-grid">
             <div className="footer-brand">
-              <BrandLink />
+              <BrandLink lazy />
               <p className="mt-5">Nurses, carers and support workers for care homes, supported living and mental health services<span>{" "}across the UK</span>. Our office is on Kenton Road in Harrow.</p>
               <p><a href="tel:+442034888172" className="footer-big">020 3488 8172</a><br /><a href="mailto:info@aviteushealthcare.co.uk">info@aviteushealthcare.co.uk</a></p>
               <div className="socials">

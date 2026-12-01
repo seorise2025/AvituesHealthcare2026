@@ -6,7 +6,7 @@ import Seo from "@/components/Seo";
 export default function GuideRegistrationDocuments() {
   return (
     <>
-      <Seo title="Documents to Join a Care Agency (2026) | Aviteus" description="The documents care workers and nurses need to register with a healthcare agency, including current right to work rules, share codes, DBS and NMC details." path="/resources/agency-registration-documents/" jsonLd={[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I use my old biometric residence permit?", "acceptedAnswer": {"@type": "Answer", "text": "Employers now use the Home Office online service to check most people who are not British or Irish citizens. You will usually need a share code to prove your right to work."}}, {"@type": "Question", "name": "Do I need a new DBS check for every agency?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. If you are on the DBS Update Service and your existing certificate is at the right level for the work, the agency may be able to use it."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aviteushealthcare.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aviteushealthcare.co.uk/resources/"}, {"@type": "ListItem", "position": 3, "name": "Agency registration documents", "item": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/"}]}]} />
+      <Seo title="Documents to Join a Care Agency (2026) | Aviteus" description="The documents care workers and nurses need to register with a healthcare agency, including current right to work rules, share codes, DBS and NMC details." path="/resources/agency-registration-documents/" jsonLd={[{"@context": "https://schema.org", "@graph": [{"@type": "EmploymentAgency", "@id": "https://aviteushealthcare.co.uk/#organisation", "name": "Aviteus Healthcare", "legalName": "Aviteus Healthcare Ltd", "url": "https://aviteushealthcare.co.uk/", "logo": {"@id": "https://aviteushealthcare.co.uk/#logo"}, "image": {"@id": "https://aviteushealthcare.co.uk/#logo"}, "description": "Healthcare staffing agency supplying agency nurses, healthcare assistants, senior carers and support workers to care homes, supported living and mental health services.", "telephone": "+44 20 3488 8172", "email": "info@aviteushealthcare.co.uk", "foundingDate": "2021-04-15", "address": {"@type": "PostalAddress", "streetAddress": "Suite 5, 3rd Floor, Alpha House, 296 Kenton Road", "addressLocality": "Harrow", "addressRegion": "London", "postalCode": "HA3 8DD", "addressCountry": "GB"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.586254, "longitude": -0.308263}, "identifier": [{"@type": "PropertyValue", "propertyID": "Companies House company number", "value": "13337393"}, {"@type": "PropertyValue", "propertyID": "ICO registration number", "value": "ZB303299"}], "knowsAbout": ["Agency nursing", "Healthcare assistants", "Support workers", "Care home staffing", "Supported living staffing", "Mental health staffing", "Temporary staffing"], "sameAs": ["https://www.linkedin.com/company/aviteus-healthcare", "https://www.facebook.com/Aviteus-Healthcare-105692805507912", "https://www.instagram.com/aviteus_healthcare/", "https://find-and-update.company-information.service.gov.uk/company/13337393"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+44 20 3488 8172", "email": "info@aviteushealthcare.co.uk", "availableLanguage": "en-GB", "areaServed": "GB", "hoursAvailable": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "areaServed": {"@type": "Country", "name": "United Kingdom"}}, {"@type": "ImageObject", "@id": "https://aviteushealthcare.co.uk/#logo", "url": "https://aviteushealthcare.co.uk/images/logo.png", "contentUrl": "https://aviteushealthcare.co.uk/images/logo.png", "caption": "Aviteus Healthcare logo", "width": {"@type": "QuantitativeValue", "value": 454, "unitText": "px"}, "height": {"@type": "QuantitativeValue", "value": 236, "unitText": "px"}}, {"@type": "WebSite", "@id": "https://aviteushealthcare.co.uk/#website", "url": "https://aviteushealthcare.co.uk/", "name": "Aviteus Healthcare", "publisher": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "inLanguage": "en-GB"}, {"@type": "FAQPage", "@id": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/#webpage", "url": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/", "name": "Documents to Join a Care Agency (2026) | Aviteus", "description": "The documents care workers and nurses need to register with a healthcare agency, including current right to work rules, share codes, DBS and NMC details.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://aviteushealthcare.co.uk/#website"}, "about": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "publisher": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "dateModified": "2026-12-01", "mainEntity": [{"@type": "Question", "name": "Can I use my old biometric residence permit?", "acceptedAnswer": {"@type": "Answer", "text": "Employers now use the Home Office online service to check most people who are not British or Irish citizens. You will usually need a share code to prove your right to work."}}, {"@type": "Question", "name": "Do I need a new DBS check for every agency?", "acceptedAnswer": {"@type": "Answer", "text": "Not always. If you are on the DBS Update Service and your existing certificate is at the right level for the work, the agency may be able to use it."}}], "breadcrumb": {"@id": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aviteushealthcare.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aviteushealthcare.co.uk/resources/"}, {"@type": "ListItem", "position": 3, "name": "Agency registration documents", "item": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/"}]}, {"@type": "Article", "@id": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/#article", "headline": "Documents you need to join a care agency.", "description": "The documents care workers and nurses need to register with a healthcare agency, including current right to work rules, share codes, DBS and NMC details.", "author": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "publisher": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "image": {"@id": "https://aviteushealthcare.co.uk/#logo"}, "mainEntityOfPage": {"@id": "https://aviteushealthcare.co.uk/resources/agency-registration-documents/#webpage"}, "inLanguage": "en-GB", "datePublished": "2026-11-25", "dateModified": "2026-12-01"}]}]} />
       <article className="section">
         <div className="container layout-side">
           <div className="prose">
@@ -21,6 +21,20 @@ export default function GuideRegistrationDocuments() {
             <h1>Documents you need to join a care agency.</h1>
             <p className="article-meta">By Aviteus Healthcare. Checked against official guidance on 25 November 2026.</p>
             <p className="intro">The checks before your first shift take time. Most delays come from missing documents. Get these ready and you can start sooner.</p>
+            <div className="answer-card" id="short-answer">
+              <p className="answer-card__label">Short answer</p>
+              <h2 className="answer-card__q">What documents do you need to join a care agency?</h2>
+              <p className="answer-card__text">You need proof of your right to work in the UK, photo ID, proof of address from the last three months, your National Insurance number, details of two referees and any training certificates you hold. Nurses also need their NMC PIN. Most non-UK nationals now prove right to work with an online share code.</p>
+              <div className="takeaways">
+                <h3 className="takeaways__h">Key takeaways</h3>
+                <ul>
+                  <li>Right to work proof, often an eVisa share code</li>
+                  <li>Photo ID and recent proof of address</li>
+                  <li>National Insurance number and two referees</li>
+                  <li>Training certificates, and the NMC PIN for nurses</li>
+                </ul>
+              </div>
+            </div>
             <h2>1. Proof of your right to work</h2>
             <p>Every agency must check that you are allowed to do the work before you start. What you show depends on your status:</p>
             <ul>
@@ -71,6 +85,15 @@ export default function GuideRegistrationDocuments() {
                 </div>
               </details>
             </section>
+            <nav className="related" aria-label="Related reading">
+              <h2 className="h4">Related reading</h2>
+              <ul>
+                <li><Link to="/resources/">All guides</Link></li>
+                <li><Link to="/resources/become-agency-healthcare-assistant/">How to become an agency HCA</Link></li>
+                <li><Link to="/candidates/register/">Register with Aviteus</Link></li>
+                <li><Link to="/candidates/">Working with Aviteus</Link></li>
+              </ul>
+            </nav>
             <div className="sources">
               <h2 className="h4">Official sources</h2>
               <ul>
@@ -95,6 +118,11 @@ export default function GuideRegistrationDocuments() {
           </aside>
         </div>
       </article>
+      <div className="page-updated">
+        <div className="container">
+          <p>Last updated{" "}<time dateTime="2026-12-01">1 December 2026</time>{" "}by the Aviteus Healthcare team.</p>
+        </div>
+      </div>
     </>
   );
 }

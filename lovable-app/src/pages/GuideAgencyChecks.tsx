@@ -6,7 +6,7 @@ import Seo from "@/components/Seo";
 export default function GuideAgencyChecks() {
   return (
     <>
-      <Seo title="Checks Before Booking Agency Care Staff | Aviteus" description="A checklist for care managers: the checks to ask any agency about before a worker arrives, what you can verify yourself, and the warning signs to look for." path="/resources/checks-before-booking-agency-staff/" jsonLd={[{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who does the right to work check for an agency worker?", "acceptedAnswer": {"@type": "Answer", "text": "The business that employs or engages the worker carries out the check. For most temporary agency workers, that is the agency. You can still ask how and when it was done."}}, {"@type": "Question", "name": "Can I ask to see a worker's DBS certificate?", "acceptedAnswer": {"@type": "Answer", "text": "You can ask the agency to confirm the level, date and whether the worker is on the Update Service. Sharing the certificate itself depends on the agency's data protection arrangements with the worker."}}]}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aviteushealthcare.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aviteushealthcare.co.uk/resources/"}, {"@type": "ListItem", "position": 3, "name": "Checks before booking agency staff", "item": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/"}]}]} />
+      <Seo title="Checks Before Booking Agency Care Staff | Aviteus" description="A checklist for care managers: the checks to ask any agency about before a worker arrives, what you can verify yourself, and the warning signs to look for." path="/resources/checks-before-booking-agency-staff/" jsonLd={[{"@context": "https://schema.org", "@graph": [{"@type": "EmploymentAgency", "@id": "https://aviteushealthcare.co.uk/#organisation", "name": "Aviteus Healthcare", "legalName": "Aviteus Healthcare Ltd", "url": "https://aviteushealthcare.co.uk/", "logo": {"@id": "https://aviteushealthcare.co.uk/#logo"}, "image": {"@id": "https://aviteushealthcare.co.uk/#logo"}, "description": "Healthcare staffing agency supplying agency nurses, healthcare assistants, senior carers and support workers to care homes, supported living and mental health services.", "telephone": "+44 20 3488 8172", "email": "info@aviteushealthcare.co.uk", "foundingDate": "2021-04-15", "address": {"@type": "PostalAddress", "streetAddress": "Suite 5, 3rd Floor, Alpha House, 296 Kenton Road", "addressLocality": "Harrow", "addressRegion": "London", "postalCode": "HA3 8DD", "addressCountry": "GB"}, "geo": {"@type": "GeoCoordinates", "latitude": 51.586254, "longitude": -0.308263}, "identifier": [{"@type": "PropertyValue", "propertyID": "Companies House company number", "value": "13337393"}, {"@type": "PropertyValue", "propertyID": "ICO registration number", "value": "ZB303299"}], "knowsAbout": ["Agency nursing", "Healthcare assistants", "Support workers", "Care home staffing", "Supported living staffing", "Mental health staffing", "Temporary staffing"], "sameAs": ["https://www.linkedin.com/company/aviteus-healthcare", "https://www.facebook.com/Aviteus-Healthcare-105692805507912", "https://www.instagram.com/aviteus_healthcare/", "https://find-and-update.company-information.service.gov.uk/company/13337393"], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+44 20 3488 8172", "email": "info@aviteushealthcare.co.uk", "availableLanguage": "en-GB", "areaServed": "GB", "hoursAvailable": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"], "opens": "00:00", "closes": "23:59"}, "areaServed": {"@type": "Country", "name": "United Kingdom"}}, {"@type": "ImageObject", "@id": "https://aviteushealthcare.co.uk/#logo", "url": "https://aviteushealthcare.co.uk/images/logo.png", "contentUrl": "https://aviteushealthcare.co.uk/images/logo.png", "caption": "Aviteus Healthcare logo", "width": {"@type": "QuantitativeValue", "value": 454, "unitText": "px"}, "height": {"@type": "QuantitativeValue", "value": 236, "unitText": "px"}}, {"@type": "WebSite", "@id": "https://aviteushealthcare.co.uk/#website", "url": "https://aviteushealthcare.co.uk/", "name": "Aviteus Healthcare", "publisher": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "inLanguage": "en-GB"}, {"@type": "FAQPage", "@id": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/#webpage", "url": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/", "name": "Checks Before Booking Agency Care Staff | Aviteus", "description": "A checklist for care managers: the checks to ask any agency about before a worker arrives, what you can verify yourself, and the warning signs to look for.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://aviteushealthcare.co.uk/#website"}, "about": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "publisher": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "dateModified": "2026-12-01", "mainEntity": [{"@type": "Question", "name": "Who does the right to work check for an agency worker?", "acceptedAnswer": {"@type": "Answer", "text": "The business that employs or engages the worker carries out the check. For most temporary agency workers, that is the agency. You can still ask how and when it was done."}}, {"@type": "Question", "name": "Can I ask to see a worker's DBS certificate?", "acceptedAnswer": {"@type": "Answer", "text": "You can ask the agency to confirm the level, date and whether the worker is on the Update Service. Sharing the certificate itself depends on the agency's data protection arrangements with the worker."}}], "breadcrumb": {"@id": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/#breadcrumb"}}, {"@type": "BreadcrumbList", "@id": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://aviteushealthcare.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://aviteushealthcare.co.uk/resources/"}, {"@type": "ListItem", "position": 3, "name": "Checks before booking agency staff", "item": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/"}]}, {"@type": "Article", "@id": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/#article", "headline": "What to check before you book agency staff.", "description": "A checklist for care managers: the checks to ask any agency about before a worker arrives, what you can verify yourself, and the warning signs to look for.", "author": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "publisher": {"@id": "https://aviteushealthcare.co.uk/#organisation"}, "image": {"@id": "https://aviteushealthcare.co.uk/#logo"}, "mainEntityOfPage": {"@id": "https://aviteushealthcare.co.uk/resources/checks-before-booking-agency-staff/#webpage"}, "inLanguage": "en-GB", "datePublished": "2026-11-25", "dateModified": "2026-12-01"}]}]} />
       <article className="section">
         <div className="container layout-side">
           <div className="prose">
@@ -21,8 +21,20 @@ export default function GuideAgencyChecks() {
             <h1>What to check before you book agency staff.</h1>
             <p className="article-meta">By Aviteus Healthcare. Checked against official guidance on 25 November 2026.</p>
             <p className="intro">An agency worker on your floor is working in your service. If something goes wrong, or an inspector asks, you need to know how that person was checked. Here are the questions to ask, and the checks you can make yourself.</p>
-            <h2>The short answer</h2>
-            <p>Before a new agency worker starts, make sure you have confirmed their identity, their right to work, the right level of criminal record check, their references, their training and, for nurses, their NMC registration. Ask the agency for this in writing before the shift.</p>
+            <div className="answer-card" id="short-answer">
+              <p className="answer-card__label">Short answer</p>
+              <h2 className="answer-card__q">What should you check before booking agency care staff?</h2>
+              <p className="answer-card__text">Check five things for every agency worker: right to work, a criminal record check at the right level, two references, current mandatory training and, for nurses, NMC registration with no restrictions. Ask the agency for written confirmation before the shift, check nurses on the public NMC register yourself, and keep a record for inspection.</p>
+              <div className="takeaways">
+                <h3 className="takeaways__h">Key takeaways</h3>
+                <ul>
+                  <li>Right to work, criminal record check, references, training, NMC</li>
+                  <li>Get confirmation in writing before the shift, not after</li>
+                  <li>Two checks you can do yourself in minutes</li>
+                  <li>Keep a record: inspectors will ask how agency staff were checked</li>
+                </ul>
+              </div>
+            </div>
             <h2>The checklist</h2>
             <div className="table-wrap">
               <table className="data">
@@ -115,6 +127,15 @@ export default function GuideAgencyChecks() {
                 </div>
               </details>
             </section>
+            <nav className="related" aria-label="Related reading">
+              <h2 className="h4">Related reading</h2>
+              <ul>
+                <li><Link to="/resources/">All guides</Link></li>
+                <li><Link to="/resources/rgn-rmn-rnld-nurse-differences/">Which nurse your service needs</Link></li>
+                <li><Link to="/compliance/">Aviteus registrations and policies</Link></li>
+                <li><Link to="/hire-staff/">Book agency staff</Link></li>
+              </ul>
+            </nav>
             <div className="sources">
               <h2 className="h4">Official sources</h2>
               <ul>
@@ -139,6 +160,11 @@ export default function GuideAgencyChecks() {
           </aside>
         </div>
       </article>
+      <div className="page-updated">
+        <div className="container">
+          <p>Last updated{" "}<time dateTime="2026-12-01">1 December 2026</time>{" "}by the Aviteus Healthcare team.</p>
+        </div>
+      </div>
     </>
   );
 }

@@ -3,6 +3,8 @@
   "private": true,
   "description": "Browser tests. Playwright is expected to be installed globally or in the environment.",
   "devDependencies": {
-    "axe-core": "4.10.2"
+    "axe-core": "4.10.2",
+    "schema-dts": "1.1.2",
+    "typescript": "5.6.3"
   }
 }

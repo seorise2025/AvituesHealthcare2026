@@ -242,6 +242,17 @@ def breadcrumb_schema(meta, base):
     return {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
 
 
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import schema_graph  # noqa: E402
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def long_date(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} {MONTHS[int(m) - 1]} {y}"
+
+
 def org_schema(cfg, claims):
     b = cfg["business"]
     s = {
@@ -268,6 +279,44 @@ def org_schema(cfg, claims):
     if claims["coverage"].get("approved"):
         s["areaServed"] = {"@type": "Country", "name": "United Kingdom"}
     return s
+
+
+LLMS_GROUPS = [
+    ("About Aviteus Healthcare", ("/about-us/", "/compliance/", "/contact-us/")),
+    ("For care providers", ("/hire-staff/", "/sectors/", "/request-staff/")),
+    ("For care workers", ("/candidates/", "/jobs/")),
+    ("Guides", ("/resources/",)),
+    ("Policies", ("/privacy-policy/", "/cookie-policy/", "/accessibility/")),
+]
+
+
+def llms_txt(cfg, sitemap):
+    """A plain map of the site for AI assistants (llmstxt.org format)."""
+    b, site = cfg["business"], cfg["site_url"]
+    lines = [f"# {b['trading_name']}", "",
+             f"> {b['legal_name']} is a UK healthcare staffing agency founded on 15 April 2021 and based at "
+             f"{b['trading_address']['street']}, {b['trading_address']['locality']}, {b['trading_address']['postcode']}. "
+             "It supplies agency nurses (RGN, RMN, RNLD), healthcare assistants, senior carers and support workers to "
+             "care homes, supported living and mental health services across the UK.", "",
+             f"- Phone: {b['phone_display']} (staffing line, answered 24 hours a day)",
+             f"- Email: {b['email']}",
+             f"- Company number: {b['company_number']} (England and Wales). ICO registration: {b['ico_registration']}",
+             "- Workers are never charged a fee. Aviteus does not hold a visa sponsor licence and does not supply doctors, therapists or social workers.",
+             ""]
+    used = set()
+    for title, prefixes in LLMS_GROUPS:
+        rows = [(p, m) for p, _, m in sitemap if p not in used and p != "/" and p.startswith(prefixes)]
+        if not rows:
+            continue
+        lines += [f"## {title}", ""]
+        for p, m in rows:
+            used.add(p)
+            name = m["title"].split(" | ")[0]
+            lines.append(f"- [{name}]({site}{p}): {m['description']}")
+        lines.append("")
+    lines += ["## Optional", "", f"- [Home]({site}/): Overview of services, roles and how booking works",
+              f"- [Sitemap]({site}/sitemap.xml)", ""]
+    return "\n".join(lines)
 
 
 # --------------------------------------------------------------------------- build
@@ -309,7 +358,12 @@ def build(mode, qa=False, claims_path=None, config_path=None, out=None):
         hd = partials["header"]
         for key in NAV_KEYS:
             hd = hd.replace("{{nav_" + key + "}}", 'aria-current="page"' if meta.get("nav") == key else "")
-        doc = hd + body + partials["footer"].replace("{{consent}}", partials["consent"] if analytics else "")
+        updated_band = ""
+        if meta.get("updated") and "noindex" not in meta.get("robots", ""):
+            updated_band = (f'\n<div class="page-updated"><div class="container"><p>Last updated '
+                            f'<time datetime="{meta["updated"]}">{long_date(meta["updated"])}</time> '
+                            f'by the Aviteus Healthcare team.</p></div></div>\n')
+        doc = hd + body + updated_band + partials["footer"].replace("{{consent}}", partials["consent"] if analytics else "")
         doc = re.sub(r"\{\{form:([a-z]+)\}\}", lambda m: read(os.path.join(SRC, "partials", "form-" + m.group(1) + ".html")), doc)
         doc = re.sub(r"\{\{icon:([a-z]+)\}\}", lambda m: ICONS[m.group(1)], doc)
         doc = doc.replace("{{year}}", str(date.today().year))
@@ -323,15 +377,10 @@ def build(mode, qa=False, claims_path=None, config_path=None, out=None):
         used |= f.used
 
         # Schema is built from the filtered page, so it only reflects what visitors see.
-        schemas = []
         kinds = [k.strip() for k in meta.get("schema", "").split(",") if k.strip()]
-        if "org" in kinds:
-            schemas.append(org_schema(cfg, claims if mode == "production" else {k: {"approved": True} for k in claims}))
-        if "faq" in kinds and (s := faq_schema(doc)):
-            schemas.append(s)
-        if (bc := breadcrumb_schema(meta, base)):
-            schemas.append(bc)
-        schema_html = "\n".join('<script type="application/ld+json">' + json.dumps(s, ensure_ascii=False) + "</script>" for s in schemas)
+        approved = (lambda cid: claims[cid].get("approved")) if mode == "production" else (lambda cid: True)
+        g = schema_graph.graph(cfg, meta, doc, kinds, approved)
+        schema_html = '<script type="application/ld+json">' + json.dumps(g, ensure_ascii=False) + "</script>"
 
         robots = "noindex,nofollow" if noindex_all else meta.get("robots", "index,follow")
         h = partials["head"]
@@ -353,7 +402,7 @@ def build(mode, qa=False, claims_path=None, config_path=None, out=None):
             fh.write(page_html)
         built.append((meta, out, page_html))
         if "noindex" not in meta.get("robots", "") and meta["path"] != "/404/":
-            sitemap.append(meta["path"])
+            sitemap.append((meta["path"], meta.get("updated") or date.today().isoformat(), meta))
 
     # robots.txt and sitemap.xml
     if noindex_all:
@@ -364,10 +413,13 @@ def build(mode, qa=False, claims_path=None, config_path=None, out=None):
         fh.write(robots_txt)
     today = date.today().isoformat()
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    xml += [f"  <url><loc>{base}{p}</loc><lastmod>{today}</lastmod></url>" for p in sitemap]
+    xml += [f"  <url><loc>{base}{p}</loc><lastmod>{lm}</lastmod></url>" for p, lm, _ in sitemap]
     xml.append("</urlset>")
     with open(os.path.join(out_dir, "sitemap.xml"), "w") as fh:
         fh.write("\n".join(xml) + "\n")
+
+    with open(os.path.join(out_dir, "llms.txt"), "w") as fh:
+        fh.write(llms_txt(cfg, sitemap))
 
     # ---------------------------------------------------------------- validation
     server_assets = tuple(cfg["server_assets"])   # files carried over from the live server

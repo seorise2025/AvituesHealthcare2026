@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-11-25T11:53:41.148Z",
+  "ran_at": "2026-12-01T09:08:37.932Z",
   "checks": [
     {
       "name": "[desktop] primary call to action visible on a service page",
@@ -39,12 +39,12 @@
     {
       "name": "[desktop] valid request lands on the thank-you page with a reference",
       "ok": true,
-      "detail": "AV-20261125-EC3QL"
+      "detail": "AV-20261201-RV3VL"
     },
     {
       "name": "[desktop] request emailed to the bookings inbox",
       "ok": true,
-      "detail": "URGENT Staff request: Oak House Care Home (AV-20261125-EC3QL)"
+      "detail": "URGENT Staff request: Oak House Care Home (AV-20261201-RV3VL)"
     },
     {
       "name": "[desktop] bookings email has Reply-To set to the visitor",
@@ -119,12 +119,12 @@
     {
       "name": "[mobile] valid request lands on the thank-you page with a reference",
       "ok": true,
-      "detail": "AV-20261125-43DGY"
+      "detail": "AV-20261201-YN9BA"
     },
     {
       "name": "[mobile] request emailed to the bookings inbox",
       "ok": true,
-      "detail": "URGENT Staff request: Oak House Care Home (AV-20261125-43DGY)"
+      "detail": "URGENT Staff request: Oak House Care Home (AV-20261201-YN9BA)"
     },
     {
       "name": "[mobile] bookings email has Reply-To set to the visitor",
@@ -244,7 +244,7 @@
     {
       "name": "no broken internal links or assets",
       "ok": true,
-      "detail": "37 checked; broken: "
+      "detail": "43 checked; broken: "
     },
     {
       "name": "[consent] banner shown when analytics is configured",
@@ -284,7 +284,7 @@
     {
       "name": "[performance] home: LCP under 2.5s on slow mobile",
       "ok": true,
-      "detail": "LCP 1240ms, CLS 0, 211 KB, 9 requests"
+      "detail": "LCP 1080ms, CLS 0, 175 KB, 9 requests"
     },
     {
       "name": "[performance] home: layout shift under 0.1",
@@ -294,7 +294,7 @@
     {
       "name": "[performance] request-staff: LCP under 2.5s on slow mobile",
       "ok": true,
-      "detail": "LCP 1132ms, CLS 0, 199 KB, 9 requests"
+      "detail": "LCP 1024ms, CLS 0, 163 KB, 9 requests"
     },
     {
       "name": "[performance] request-staff: layout shift under 0.1",
@@ -304,7 +304,7 @@
     {
       "name": "[performance] care-homes: LCP under 2.5s on slow mobile",
       "ok": true,
-      "detail": "LCP 1088ms, CLS 0, 197 KB, 9 requests"
+      "detail": "LCP 1104ms, CLS 0, 165 KB, 9 requests"
     },
     {
       "name": "[performance] care-homes: layout shift under 0.1",
@@ -314,10 +314,9 @@
   ],
   "axe": {},
   "links": {
-    "pages": 30,
-    "checked": 37,
+    "pages": 34,
+    "checked": 43,
     "carried_from_live_server": [
-      "/favicon.ico 404",
       "/files/Modern-Slavery-Aviteus%20Healthcare%20LTD.pdf 404",
       "/files/PPN-0621-Carbon-Reduction-Plan-Aviteus.pdf 404",
       "/files/TIMESHEET_&_Assesment_Aviteus_Healthcare.pdf 404",
@@ -326,32 +325,32 @@
   },
   "performance": {
     "home": {
-      "kb_transferred": 211,
+      "kb_transferred": 175,
       "requests": 9,
-      "load_ms": 1502,
-      "lcp_ms": 1240,
+      "load_ms": 1348,
+      "lcp_ms": 1080,
       "cls": 0,
       "profile": "mobile, 4x CPU slowdown, 1.6 Mbps, 150 ms latency"
     },
     "request-staff": {
-      "kb_transferred": 199,
+      "kb_transferred": 163,
       "requests": 9,
-      "load_ms": 1405,
-      "lcp_ms": 1132,
+      "load_ms": 1296,
+      "lcp_ms": 1024,
       "cls": 0,
       "profile": "mobile, 4x CPU slowdown, 1.6 Mbps, 150 ms latency"
     },
     "care-homes": {
-      "kb_transferred": 197,
+      "kb_transferred": 165,
       "requests": 9,
-      "load_ms": 1359,
-      "lcp_ms": 1088,
+      "load_ms": 1366,
+      "lcp_ms": 1104,
       "cls": 0,
       "profile": "mobile, 4x CPU slowdown, 1.6 Mbps, 150 ms latency"
     }
   },
   "notes": [
-    "Files expected from the live server (not in this repo): /favicon.ico, /files/Modern-Slavery-Aviteus%20Healthcare%20LTD.pdf, /files/PPN-0621-Carbon-Reduction-Plan-Aviteus.pdf, /files/TIMESHEET_&_Assesment_Aviteus_Healthcare.pdf, /files/cyber-essentials-certificate.pdf"
+    "Files expected from the live server (not in this repo): /files/Modern-Slavery-Aviteus%20Healthcare%20LTD.pdf, /files/PPN-0621-Carbon-Reduction-Plan-Aviteus.pdf, /files/TIMESHEET_&_Assesment_Aviteus_Healthcare.pdf, /files/cyber-essentials-certificate.pdf"
   ],
   "summary": {
     "passed": 62,

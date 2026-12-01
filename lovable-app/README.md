@@ -107,3 +107,10 @@ Frameworks, client names, testimonials, Cyber Essentials and the candidate benef
 ## SEO note
 
 This is a single-page app. Google renders JavaScript, and each page sets its own title, description, canonical link and schema. Other crawlers and link previews may only see the homepage tags. If that matters later, add pre-rendering at the hosting layer.
+
+## Search engines and AI assistants
+
+- **Pre-rendered HTML.** `npm run build` writes every route as complete HTML (`scripts/prerender.mjs`), so crawlers that do not run JavaScript, such as GPTBot, ClaudeBot and PerplexityBot, see the full page. The browser then hydrates it. Keep `build` as the build command in Lovable. If Lovable ever builds with plain `vite build`, the pre-render step is skipped and crawlers get an empty page.
+- **Schema.** One JSON-LD `@graph` per page, linked to a single Organization (`docs/13-schema.md`). Check it with `python3 tests/check_schema.py lovable-app/dist`.
+- **`public/llms.txt`, `public/robots.txt`, `public/sitemap.xml`** are copied from the static build. AI crawlers are allowed by name.
+- **Answers, FAQs and related links** come from `content/aeo.py` in the main repo. If you edit them here in Lovable, edit the page files directly.
