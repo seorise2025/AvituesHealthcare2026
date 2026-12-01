@@ -29,7 +29,7 @@
       "imgs_no_alt": 0,
       "imgs_no_dims": 0,
       "has_updated_date": true,
-      "intent": "Navigational + commercial (brand, 'healthcare staffing agency')"
+      "intent": "Brand + commercial (brand, 'healthcare staffing agency')"
     },
     {
       "path": "/about-us/",
@@ -62,7 +62,7 @@
       "imgs_no_alt": 0,
       "imgs_no_dims": 0,
       "has_updated_date": true,
-      "intent": "Navigational/trust (who is Aviteus)"
+      "intent": "Brand/trust (who is Aviteus)"
     },
     {
       "path": "/accessibility/",
@@ -186,7 +186,7 @@
       "imgs_no_alt": 0,
       "imgs_no_dims": 0,
       "has_updated_date": false,
-      "intent": "Navigational (existing workers)"
+      "intent": "Brand (existing workers)"
     },
     {
       "path": "/compliance/",
@@ -251,7 +251,7 @@
       "imgs_no_alt": 0,
       "imgs_no_dims": 0,
       "has_updated_date": true,
-      "intent": "Navigational/local (phone, address)"
+      "intent": "Brand/local (phone, address)"
     },
     {
       "path": "/cookie-policy/",

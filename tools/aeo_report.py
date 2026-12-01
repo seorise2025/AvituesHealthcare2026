@@ -136,7 +136,7 @@ def link_doc():
          "- **Pillar: care providers** `/hire-staff/`: links to every service page, every sector page and the employer guides. Every service and sector page links back to it.",
          "- **Pillar: care workers** `/candidates/`: links to the roles hub, registration and the worker guides. Every role page and worker guide links back to it.",
          "- **Pillar: guides** `/resources/`: lists all seven guides. Every guide links back to it and to the service page it supports.",
-         "- Breadcrumbs on every page (with BreadcrumbList schema). Footer service navigation on every page.",
+         "- Breadcrumbs on every page (with BreadcrumbList schema). Footer service links on every page.",
          "- Every indexable page is 1 click from the home page (header, footer or home page links), so all are well within 3 clicks.", "",
          "## Related-reading links (hub and spoke)", "",
          "| Source | Target | Anchor | Reason |", "|---|---|---|---|"]

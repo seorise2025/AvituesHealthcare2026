@@ -14,7 +14,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DIST = os.path.join(ROOT, sys.argv[1] if len(sys.argv) > 1 else "dist/qa")
 
 INTENT = {
-    "/": "Navigational + commercial (brand, 'healthcare staffing agency')",
+    "/": "Brand + commercial (brand, 'healthcare staffing agency')",
     "/hire-staff/": "Commercial (compare services, cost factors)",
     "/hire-staff/emergency-cover/": "Transactional, urgent ('emergency care staff today')",
     "/hire-staff/temporary-staffing/": "Commercial ('temporary care staff', block booking)",
@@ -26,13 +26,13 @@ INTENT = {
     "/compliance/": "Commercial investigation (trust, registrations)",
     "/candidates/": "Commercial, worker side ('care agency jobs')",
     "/candidates/register/": "Transactional, worker side (registration form)",
-    "/candidates/timesheet/": "Navigational (existing workers)",
+    "/candidates/timesheet/": "Brand (existing workers)",
     "/jobs/": "Commercial, worker side (roles)",
     "/jobs/healthcare-assistant/": "Commercial/informational ('agency HCA jobs', 'HCA duties')",
     "/jobs/support-worker/": "Commercial/informational ('agency support worker jobs')",
     "/jobs/registered-nurse/": "Commercial/informational ('agency nurse jobs')",
-    "/about-us/": "Navigational/trust (who is Aviteus)",
-    "/contact-us/": "Navigational/local (phone, address)",
+    "/about-us/": "Brand/trust (who is Aviteus)",
+    "/contact-us/": "Brand/local (phone, address)",
     "/resources/": "Informational hub",
     "/resources/checks-before-booking-agency-staff/": "Informational ('checks before using agency staff')",
     "/resources/plan-for-staff-shortages/": "Informational ('care home staff shortage plan')",
@@ -165,7 +165,7 @@ for r in rows:
     elif r["description_len"] < 70 and idx: issues.append(("Meta description under 70 characters", r["path"], str(r["description_len"])))
     if r["h1_count"] != 1: issues.append(("H1 count is not 1", r["path"], str(r["h1_count"])))
     if r["heading_skips"]: issues.append(("Heading level skipped", r["path"], ", ".join(r["heading_skips"])))
-    if idx and r["words"] < 300 and r["intent"].split(" ")[0] not in ("Utility", "Legal", "Transactional", "Navigational"): issues.append(("Thin page (under 300 words of main content)", r["path"], str(r["words"])))
+    if idx and r["words"] < 300 and r["intent"].split(" ")[0] not in ("Utility", "Legal", "Transactional", "Brand"): issues.append(("Thin page (under 300 words of main content)", r["path"], str(r["words"])))
     if idx and r["links_in_content"] == 0 and r["path"] != "/": issues.append(("No in-content links point here (nav/footer only)", r["path"], f'{r["links_in_any"]} links in total'))
     if r["links_in_any"] == 0 and r["path"] != "/": issues.append(("Orphan page", r["path"], ""))
     if r["depth"] is None or r["depth"] > 3: issues.append(("More than 3 clicks from home", r["path"], str(r["depth"])))

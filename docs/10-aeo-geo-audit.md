@@ -34,14 +34,14 @@ Words = words in `<main>` only. Links in = pages linking from their main content
 
 | Page | Title (chars) | H1 | Words | Schema | Links out (content) | Links in (content / any) | Intent |
 |---|---|---|---|---|---|---|---|
-| `/` | Healthcare Staffing Agency for Care Providers | Aviteus (55) | Agency nurses and care staff, wherever you are in the UK | 1164 | EmploymentAgency, FAQPage | 16 | 27 / 30 | Navigational + commercial (brand, 'healthcare staffing agency') |
-| `/about-us/` | About Aviteus Healthcare | Staffing Agency in Harrow (52) | About Aviteus Healthcare | 295 | BreadcrumbList, EmploymentAgency | 2 | 0 / 30 | Navigational/trust (who is Aviteus) |
+| `/` | Healthcare Staffing Agency for Care Providers | Aviteus (55) | Agency nurses and care staff, wherever you are in the UK | 1164 | EmploymentAgency, FAQPage | 16 | 27 / 30 | Brand + commercial (brand, 'healthcare staffing agency') |
+| `/about-us/` | About Aviteus Healthcare | Staffing Agency in Harrow (52) | About Aviteus Healthcare | 295 | BreadcrumbList, EmploymentAgency | 2 | 0 / 30 | Brand/trust (who is Aviteus) |
 | `/accessibility/` | Accessibility Statement | Aviteus Healthcare (44) | Accessibility statement | 283 | BreadcrumbList | 1 | 0 / 30 | Legal |
 | `/candidates/` | Healthcare Agency Work for HCAs & Nurses | Aviteus (50) | Agency work in care, on your terms | 447 | BreadcrumbList, FAQPage | 8 | 3 / 30 | Commercial, worker side ('care agency jobs') |
 | `/candidates/register/` | Register With a Healthcare Agency | Aviteus Healthcare (54) | Register with Aviteus | 518 | BreadcrumbList, FAQPage | 4 | 9 / 30 | Transactional, worker side (registration form) |
-| `/candidates/timesheet/` | Timesheets for Aviteus Workers | Aviteus Healthcare (51) | Timesheets | 92 | None | 3 | 1 / 30 | Navigational (existing workers) |
+| `/candidates/timesheet/` | Timesheets for Aviteus Workers | Aviteus Healthcare (51) | Timesheets | 92 | None | 3 | 1 / 30 | Brand (existing workers) |
 | `/compliance/` | Agency Staff Compliance & Vetting | Aviteus Healthcare (54) | Registrations and policies | 187 | BreadcrumbList, FAQPage | 2 | 6 / 30 | Commercial investigation (trust, registrations) |
-| `/contact-us/` | Contact Aviteus Healthcare | 020 3488 8172 | Harrow (51) | Contact us | 245 | BreadcrumbList, EmploymentAgency | 4 | 2 / 30 | Navigational/local (phone, address) |
+| `/contact-us/` | Contact Aviteus Healthcare | 020 3488 8172 | Harrow (51) | Contact us | 245 | BreadcrumbList, EmploymentAgency | 4 | 2 / 30 | Brand/local (phone, address) |
 | `/cookie-policy/` | Cookie Notice | Aviteus Healthcare (34) | Cookie notice | 155 | BreadcrumbList | 2 | 1 / 30 | Legal |
 | `/enquiry-problem/` | Your form did not send | Aviteus Healthcare (43) | Sorry, your form did not send. | 86 | None | 3 | 0 / 0 | Utility (noindex) |
 | `/hire-staff/` | Healthcare Staffing Services | Aviteus Healthcare (49) | Staffing for care providers | 408 | BreadcrumbList, FAQPage | 7 | 7 / 30 | Commercial (compare services, cost factors) |
