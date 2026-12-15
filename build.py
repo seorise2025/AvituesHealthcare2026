@@ -269,8 +269,16 @@ def org_schema(cfg, claims):
         "address": {"@type": "PostalAddress", "streetAddress": b["trading_address"]["street"],
                     "addressLocality": b["trading_address"]["locality"],
                     "postalCode": b["trading_address"]["postcode"], "addressCountry": "GB"},
-        "sameAs": b["same_as"],
+        "sameAs": b["same_as"] + [u for cid, urls in b.get("same_as_if_claim", {}).items()
+                                  if claims.get(cid, {}).get("approved") for u in urls],
+        "identifier": [
+            {"@type": "PropertyValue", "propertyID": "Companies House company number", "value": b["company_number"]},
+            {"@type": "PropertyValue", "propertyID": "ICO data protection registration", "value": b["ico_registration"]},
+        ],
     }
+    if claims.get("apsco", {}).get("approved"):
+        s["memberOf"] = {"@type": "Organization", "name": "APSCo (Association of Professional Staffing Companies)",
+                         "url": "https://www.apsco.org/"}
     if cfg.get("logo_available"):
         s["logo"] = cfg["site_url"] + "/images/logo.png"
     if claims["h24"].get("approved"):

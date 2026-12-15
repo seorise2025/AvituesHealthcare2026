@@ -294,6 +294,31 @@ class TestConfig(unittest.TestCase):
                 if v is not None:
                     os.environ[k] = v
 
+    def test_inline_comments_from_systemd_env_file_are_ignored(self):
+        # systemd passes "90            # note" through as the value. That once meant a crash
+        # (int() on the retention days) and a fake Turnstile secret that rejected every form.
+        saved = {k: os.environ.get(k) for k in ("LEAD_RETENTION_DAYS", "TURNSTILE_SECRET", "SMTP_PASSWORD")}
+        try:
+            os.environ["LEAD_RETENTION_DAYS"] = "90            # must match the privacy notice"
+            os.environ["TURNSTILE_SECRET"] = "# optional Cloudflare Turnstile secret"
+            os.environ["SMTP_PASSWORD"] = "pa#ss"
+            s = lh.Settings()
+            self.assertEqual(s.retention_days, 90)
+            self.assertEqual(s.turnstile_secret, "")
+            self.assertEqual(lh.env("SMTP_PASSWORD"), "pa#ss")
+        finally:
+            for k, v in saved.items():
+                if v is None:
+                    os.environ.pop(k, None)
+                else:
+                    os.environ[k] = v
+
+    def test_example_env_file_has_no_inline_comments(self):
+        path = os.path.join(os.path.dirname(__file__), "..", "server", "lead-handler.env.example")
+        for line in open(path, encoding="utf-8"):
+            if not line.startswith("#") and "=" in line:
+                self.assertNotIn("#", line, f"inline comment breaks systemd: {line.strip()}")
+
 
 if __name__ == "__main__":
     unittest.main()

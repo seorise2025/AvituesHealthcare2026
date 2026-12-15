@@ -1,5 +1,5 @@
 {
-  "ran": "2026-12-15T06:10:47.880Z",
+  "ran": "2026-12-15T08:18:52.268Z",
   "passed": 52,
   "failed": 0,
   "results": [
@@ -81,17 +81,17 @@
     {
       "name": "page /jobs/healthcare-assistant/",
       "ok": true,
-      "detail": "h1=1 title=\"Healthcare Assistant Jobs | Agency HCA W\""
+      "detail": "h1=1 title=\"Healthcare Assistant Jobs in London | Ag\""
     },
     {
       "name": "page /jobs/support-worker/",
       "ok": true,
-      "detail": "h1=1 title=\"Support Worker Jobs | Agency Work | Avit\""
+      "detail": "h1=1 title=\"Support Worker Jobs in London | Agency S\""
     },
     {
       "name": "page /jobs/registered-nurse/",
       "ok": true,
-      "detail": "h1=1 title=\"Agency Nurse Jobs | RGN, RMN & RNLD Shif\""
+      "detail": "h1=1 title=\"Agency Nurse Jobs in London | RGN, RMN &\""
     },
     {
       "name": "page /about-us/",
@@ -211,7 +211,7 @@
     {
       "name": "staff request sends and shows reference",
       "ok": true,
-      "detail": "AV-20261215-2H8XP"
+      "detail": "AV-20261215-RGZ6X"
     },
     {
       "name": "registration sends",

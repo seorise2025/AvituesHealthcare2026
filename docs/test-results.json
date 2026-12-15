@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-15T06:08:38.953Z",
+  "ran_at": "2026-12-15T08:16:54.538Z",
   "checks": [
     {
       "name": "[desktop] primary call to action visible on a service page",
@@ -39,12 +39,12 @@
     {
       "name": "[desktop] valid request lands on the thank-you page with a reference",
       "ok": true,
-      "detail": "AV-20261215-WV8UM"
+      "detail": "AV-20261215-F3AB8"
     },
     {
       "name": "[desktop] request emailed to the bookings inbox",
       "ok": true,
-      "detail": "URGENT Staff request: Oak House Care Home (AV-20261215-WV8UM)"
+      "detail": "URGENT Staff request: Oak House Care Home (AV-20261215-F3AB8)"
     },
     {
       "name": "[desktop] bookings email has Reply-To set to the visitor",
@@ -119,12 +119,12 @@
     {
       "name": "[mobile] valid request lands on the thank-you page with a reference",
       "ok": true,
-      "detail": "AV-20261215-2U555"
+      "detail": "AV-20261215-5N82K"
     },
     {
       "name": "[mobile] request emailed to the bookings inbox",
       "ok": true,
-      "detail": "URGENT Staff request: Oak House Care Home (AV-20261215-2U555)"
+      "detail": "URGENT Staff request: Oak House Care Home (AV-20261215-5N82K)"
     },
     {
       "name": "[mobile] bookings email has Reply-To set to the visitor",
@@ -284,7 +284,7 @@
     {
       "name": "[performance] home: LCP under 2.5s on slow mobile",
       "ok": true,
-      "detail": "LCP 1168ms, CLS 0, 175 KB, 9 requests"
+      "detail": "LCP 1108ms, CLS 0, 174 KB, 9 requests"
     },
     {
       "name": "[performance] home: layout shift under 0.1",
@@ -294,7 +294,7 @@
     {
       "name": "[performance] request-staff: LCP under 2.5s on slow mobile",
       "ok": true,
-      "detail": "LCP 1112ms, CLS 0, 163 KB, 9 requests"
+      "detail": "LCP 1040ms, CLS 0, 162 KB, 9 requests"
     },
     {
       "name": "[performance] request-staff: layout shift under 0.1",
@@ -304,7 +304,7 @@
     {
       "name": "[performance] care-homes: LCP under 2.5s on slow mobile",
       "ok": true,
-      "detail": "LCP 1056ms, CLS 0, 165 KB, 9 requests"
+      "detail": "LCP 1024ms, CLS 0, 164 KB, 9 requests"
     },
     {
       "name": "[performance] care-homes: layout shift under 0.1",
@@ -325,26 +325,26 @@
   },
   "performance": {
     "home": {
-      "kb_transferred": 175,
+      "kb_transferred": 174,
       "requests": 9,
-      "load_ms": 1283,
-      "lcp_ms": 1168,
+      "load_ms": 1382,
+      "lcp_ms": 1108,
       "cls": 0,
       "profile": "mobile, 4x CPU slowdown, 1.6 Mbps, 150 ms latency"
     },
     "request-staff": {
-      "kb_transferred": 163,
+      "kb_transferred": 162,
       "requests": 9,
-      "load_ms": 1382,
-      "lcp_ms": 1112,
+      "load_ms": 1294,
+      "lcp_ms": 1040,
       "cls": 0,
       "profile": "mobile, 4x CPU slowdown, 1.6 Mbps, 150 ms latency"
     },
     "care-homes": {
-      "kb_transferred": 165,
+      "kb_transferred": 164,
       "requests": 9,
-      "load_ms": 1343,
-      "lcp_ms": 1056,
+      "load_ms": 1288,
+      "lcp_ms": 1024,
       "cls": 0,
       "profile": "mobile, 4x CPU slowdown, 1.6 Mbps, 150 ms latency"
     }

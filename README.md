@@ -22,7 +22,8 @@ The React pages are generated from the static build by `tools/html_to_react.py`,
 | [`docs/seo-metadata-table.md`](docs/seo-metadata-table.md) | Every page's title and meta description (generated) |
 | [`docs/07-compliance-checklist.md`](docs/07-compliance-checklist.md) | UK requirements with official sources, how each is handled, what needs sign-off |
 | [`docs/04-claims-register.md`](docs/04-claims-register.md) | Every claim that needs evidence, its owner and where it appears (generated) |
-| [`docs/15-aws-ec2-launch.md`](docs/15-aws-ec2-launch.md) | **AWS EC2 launch, step by step:** server, DNS, HTTPS, email, staging, go-live, rollback, UK SEO checks |
+| [`docs/15-aws-ec2-launch.md`](docs/15-aws-ec2-launch.md) | **Launch on the existing AWS EC2 server, step by step:** inspect, install alongside the old site, email, form test, switch, switch back, UK SEO checks |
+| [`docs/16-director-sign-off.md`](docs/16-director-sign-off.md) | **What the director must sign off,** with recommended answers: the three launch blockers, plus the checks that put hidden selling points back on the site |
 | [`docs/08-launch-checklist.md`](docs/08-launch-checklist.md) | What passed, what is untested, what blocks publication |
 | [`docs/test-results.json`](docs/test-results.json) | Latest browser test output |
 | [`docs/02-design-system.md`](docs/02-design-system.md) | Logo, colours, type, components, accessibility |

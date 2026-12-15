@@ -75,7 +75,7 @@
     },
     "apsco": {
       "label": "Current APSCo membership",
-      "evidence_needed": "Current year certificate (the one online is for 2024)",
+      "evidence_needed": "Current APSCo membership certificate. The one on the old site (/files/APSCo UK Membership Certificate 2024 final...) shows membership since 7 March 2024, certificate number 7070, for 2024 only. Approve only if membership is current, and upload the current certificate.",
       "owner": "Director",
       "blocking": false,
       "approved": false,
@@ -301,6 +301,22 @@
       "label": "Office opening hours: Monday to Friday, 9am to 5:30pm",
       "evidence_needed": "Confirm hours",
       "owner": "Operations",
+      "blocking": false,
+      "approved": false,
+      "evidence": ""
+    },
+    "socials": {
+      "label": "Facebook and Instagram accounts are the company's own",
+      "evidence_needed": "Director confirms which accounts the company controls. Found by search on 15 December 2026: Facebook 'Aviteus Healthcare | Kenton' (facebook.com/p/Aviteus-Healthcare-100083018273286), a second Facebook page 'Aviteus Healthcare | Harrow' (61558229501756) and Instagram @aviteushealthuk. The old site config also named Facebook 105692805507912 and Instagram @aviteus_healthcare, which could not be confirmed. Close or merge the duplicate Facebook page.",
+      "owner": "Director",
+      "blocking": false,
+      "approved": false,
+      "evidence": ""
+    },
+    "trustpilot": {
+      "label": "Link to the Trustpilot profile",
+      "evidence_needed": "Trustpilot shows 4.5 out of 5 from 46 reviews (checked 15 December 2026). Before the site points visitors there, the director confirms in writing that no review was written by a current employee or prompted by a reward. 13 of the reviews were posted between 23 and 28 November 2026, several read like staff reviews, and two 1-star reviews (February and August 2026) are unanswered. Under the Digital Markets, Competition and Consumers Act 2024 fake or undisclosed employee reviews are a banned practice. Reply to the negative reviews first. Never copy the star rating into schema: Google ignores self-published review stars for an agency.",
+      "owner": "Director",
       "blocking": false,
       "approved": false,
       "evidence": ""

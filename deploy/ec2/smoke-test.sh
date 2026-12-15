@@ -59,6 +59,16 @@ for f in robots.txt sitemap.xml llms.txt favicon.ico favicon.svg apple-touch-ico
   expect_code "/$f is 200" "$B/$f" 200
 done
 
+expect_redir "expired Cyber Essentials PDF" "$B/files/CyberEssentialsCertificate2025.pdf" "$B/compliance/"
+expect_redir "expired Cyber Essentials PDF (old name)" "$B/files/Cyber%20Essentials%20Certificate.pdf" "$B/compliance/"
+
+echo "Documents linked from the site (/files/)"
+# Every PDF any page links to must open. A missing one is a dead link for visitors and Google.
+pages=$("${C[@]}" "${A[@]}" "$B/sitemap.xml" | grep -oE '<loc>[^<]+</loc>' | sed -E "s#</?loc>##g; s#https://$APEX#$B#")
+links=$(for p in $pages; do "${C[@]}" "${A[@]}" "$p"; done | grep -oE 'href="/files/[^"]+"' | sort -u | sed 's/^href="//; s/"$//; s/&amp;/\&/g')
+[ -n "$links" ] || bad "found /files/ links" "none found in sitemap pages"
+for f in $links; do expect_code "$f opens" "$B$f" 200; done
+
 echo "Headers"
 for h in "strict-transport-security: max-age=31536000" "x-content-type-options: nosniff" "content-security-policy:" "referrer-policy:" "cache-control: no-cache"; do
   expect_hdr "$h" "$B/"

@@ -1,7 +1,11 @@
 {
   "site_url": "https://aviteushealthcare.co.uk",
   "logo_available": true,
-  "server_assets": ["/files/", "/images/", "/favicon.ico"],
+  "server_assets": [
+    "/files/",
+    "/images/",
+    "/favicon.ico"
+  ],
   "analytics": {
     "_note": "Leave ga4_id empty and the site sets no cookies and loads no tracking. If you add an ID, a consent banner is added and Google Analytics only loads after the visitor clicks Accept.",
     "ga4_id": ""
@@ -13,7 +17,11 @@
     "company_number": "13337393",
     "registered_in": "England and Wales",
     "registered_office": "Alpha House, 296 Kenton Road, Kenton, HA3 8DD",
-    "trading_address": {"street": "Suite 5, 3rd Floor, Alpha House, 296 Kenton Road", "locality": "Harrow", "postcode": "HA3 8DD"},
+    "trading_address": {
+      "street": "Suite 5, 3rd Floor, Alpha House, 296 Kenton Road",
+      "locality": "Harrow",
+      "postcode": "HA3 8DD"
+    },
     "ico_registration": "ZB303299",
     "vat_number": "",
     "founded": "2021-04-15",
@@ -22,9 +30,15 @@
     "email": "info@aviteushealthcare.co.uk",
     "same_as": [
       "https://www.linkedin.com/company/aviteus-healthcare",
-      "https://www.facebook.com/Aviteus-Healthcare-105692805507912",
-      "https://www.instagram.com/aviteus_healthcare/",
-      "https://find-and-update.company-information.service.gov.uk/company/13337393"
-    ]
+      "https://find-and-update.company-information.service.gov.uk/company/13337393",
+      "https://ico.org.uk/ESDWebPages/Entry/ZB303299"
+    ],
+    "_same_as_note": "same_as holds only profiles checked on 15 December 2026 as the company's own: LinkedIn (Harrow, Staffing and Recruiting), Companies House and the ICO register. The Facebook and Instagram accounts below were found by search and look like the company's, but there are two Facebook pages and the old config pointed to a third. They are used only once the director approves the 'socials' claim.",
+    "same_as_if_claim": {
+      "socials": [
+        "https://www.facebook.com/p/Aviteus-Healthcare-100083018273286/",
+        "https://www.instagram.com/aviteushealthuk/"
+      ]
+    }
   }
 }

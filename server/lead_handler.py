@@ -48,7 +48,9 @@ log = logging.getLogger("lead_handler")
 
 # --------------------------------------------------------------------------- settings
 def env(name, default=""):
-    return os.environ.get(name, default).strip()
+    # systemd's EnvironmentFile keeps "KEY=  # comment" as part of the value, so drop it here.
+    # A "#" inside a value with no space before it (for example in a password) is kept.
+    return re.sub(r"(^|\s+)#.*$", "", os.environ.get(name, default).strip()).strip()
 
 
 def env_bool(name, default):

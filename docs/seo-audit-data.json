@@ -99,13 +99,13 @@
       "path": "/candidates/",
       "title": "Healthcare Agency Work for HCAs & Nurses | Aviteus",
       "title_len": 50,
-      "description_len": 145,
+      "description_len": 144,
       "h1": [
         "Agency work in care, on your terms"
       ],
       "h1_count": 1,
       "heading_skips": [],
-      "words": 736,
+      "words": 753,
       "schema": [
         "BreadcrumbList",
         "EmploymentAgency",
@@ -198,7 +198,7 @@
       ],
       "h1_count": 1,
       "heading_skips": [],
-      "words": 488,
+      "words": 513,
       "schema": [
         "BreadcrumbList",
         "EmploymentAgency",
@@ -449,13 +449,13 @@
       "path": "/jobs/",
       "title": "Healthcare Agency Jobs: HCA, Support & Nurse | Aviteus",
       "title_len": 54,
-      "description_len": 134,
+      "description_len": 153,
       "h1": [
-        "The roles we recruit for"
+        "Care and nursing jobs we recruit for"
       ],
       "h1_count": 1,
       "heading_skips": [],
-      "words": 440,
+      "words": 459,
       "schema": [
         "BreadcrumbList",
         "CollectionPage",
@@ -480,15 +480,15 @@
     },
     {
       "path": "/jobs/healthcare-assistant/",
-      "title": "Healthcare Assistant Jobs | Agency HCA Work | Aviteus",
-      "title_len": 53,
-      "description_len": 156,
+      "title": "Healthcare Assistant Jobs in London | Agency HCA | Aviteus",
+      "title_len": 58,
+      "description_len": 139,
       "h1": [
-        "Agency healthcare assistant work"
+        "Healthcare assistant jobs in London"
       ],
       "h1_count": 1,
       "heading_skips": [],
-      "words": 619,
+      "words": 637,
       "schema": [
         "BreadcrumbList",
         "EmploymentAgency",
@@ -512,15 +512,15 @@
     },
     {
       "path": "/jobs/registered-nurse/",
-      "title": "Agency Nurse Jobs | RGN, RMN & RNLD Shifts | Aviteus",
-      "title_len": 52,
-      "description_len": 133,
+      "title": "Agency Nurse Jobs in London | RGN, RMN & RNLD | Aviteus",
+      "title_len": 55,
+      "description_len": 147,
       "h1": [
-        "Agency nursing with Aviteus"
+        "Agency nurse jobs in London"
       ],
       "h1_count": 1,
       "heading_skips": [],
-      "words": 557,
+      "words": 575,
       "schema": [
         "BreadcrumbList",
         "EmploymentAgency",
@@ -544,15 +544,15 @@
     },
     {
       "path": "/jobs/support-worker/",
-      "title": "Support Worker Jobs | Agency Work | Aviteus Healthcare",
-      "title_len": 54,
-      "description_len": 156,
+      "title": "Support Worker Jobs in London | Agency Shifts | Aviteus",
+      "title_len": 55,
+      "description_len": 147,
       "h1": [
-        "Agency support worker jobs"
+        "Agency support worker jobs in London"
       ],
       "h1_count": 1,
       "heading_skips": [],
-      "words": 626,
+      "words": 708,
       "schema": [
         "BreadcrumbList",
         "EmploymentAgency",

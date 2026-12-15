@@ -25,9 +25,13 @@ Last updated 1 December 2026. Nothing below has been invented. Each item is eith
 
 | # | Needed | Why | Used in |
 |---|---|---|---|
-| 17 | **Who owns the AWS account**, and a named person to run `docs/15-aws-ec2-launch.md` | Nothing can be launched without the account. The account should belong to Aviteus Healthcare Ltd, not to a contractor | Steps 1 to 9 |
-| 18 | **Access to the domain's DNS** (which company it is registered and managed with) | Staging record now, live records at go-live, SPF, DKIM and DMARC for email, Search Console check | Steps 3, 5, 9, 10 |
+| 17 | **A named person with SSH access to the existing EC2 server** to run `docs/15-aws-ec2-launch.md`. Also confirm the AWS account belongs to Aviteus Healthcare Ltd, not to a contractor | Nothing can be launched without server access | Steps 0 to 7 |
+| 18 | **Access to the domain's DNS** (which company it is registered and managed with) | Not needed for the switch. Needed for SPF, DKIM and DMARC for email, and the Search Console check | Steps 3, 8 |
 | 19 | **Email route for enquiries:** Amazon SES or the existing Microsoft 365 / Google Workspace mailbox | Decides the SMTP settings. The privacy notice must then name that provider and where it stores data | Step 5, privacy notice "Email delivery" line |
 | 20 | **Which inboxes get each form** (staff requests, registrations, general) and the address for certificate expiry warnings | Go in the server's env file, never in the repository | Step 5 |
-| 21 | **The four PDFs from the old server's `/files/` folder** | Linked from the new pages; only the old server has them | Step 6 |
+| 21 | **The renewed Cyber Essentials certificate** | The other PDFs are copied from the old site automatically by `switch-live`. The certificate online expired on 4 March 2026 | Step 6 |
 | 22 | **Director sign-off of the privacy notice changes:** hosting is now named as AWS (London, UK), server logs 30 days, backups 7 days | These are now true of the set-up in this repository, but they are part of blocker B1 | Privacy notice |
+| 23 | **Which Facebook and Instagram accounts are the company's** | Search found two Facebook pages and an Instagram account not named in the old config. Wrong profile links confuse search engines about who the company is | `socials` claim |
+| 24 | **Who wrote the 13 Trustpilot reviews posted 23 to 28 November 2026** | Staff reviews posing as customer reviews are banned under the DMCC Act 2024. The site will not link to Trustpilot until this is answered | `trustpilot` claim |
+| 25 | **Is `register.aviteushealthcare.co.uk` the real sign-up route for workers?** | Two sign-up routes split candidates. And should the CRM login at `app.` be hidden from Google? | `docs/15`, "The subdomains" |
+| 26 | **Correct LinkedIn and Trustpilot company text** | LinkedIn still says "CQC regulated" (the CQC record was archived on 3 September 2025). Trustpilot says "leading global" and lists a mobile number | Off-site |

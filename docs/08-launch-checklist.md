@@ -47,7 +47,7 @@ Latest results: **15/15 handler tests passed. 62/62 browser checks passed.** Ful
 | Real email delivery (SMTP provider, SPF, DKIM, DMARC, spam folders) | Tested only with a local test SMTP server | Developer: send real tests, check headers and junk folders |
 | Real CRM | No CRM details supplied. Tested only with a test webhook | Developer: point `CRM_WEBHOOK_URL` at the CRM and map the JSON fields |
 | Cloudflare Turnstile | Optional. Needs keys and network access | Only if spam becomes a problem |
-| nginx config on the real server | No AWS access. The same config was tested on nginx 1.24 and Ubuntu 24.04 (the EC2 versions): 51 of 51 live checks and 47 of 47 staging checks passed | Developer: run `deploy/ec2/smoke-test.sh live` on EC2 |
+| nginx config on the real server | No SSH access. The switch was rehearsed on a copy of a server like yours (Ubuntu 24.04, nginx 1.24, old site plus a `register.` subdomain): install, switch-live, smoke test, switch-back and a second switch all worked, and the safety stops (mixed config file, broken config) put the old site back by themselves | Developer: `deploy.sh inspect` first, then `docs/15` |
 | The real logo, favicon and `/files/` PDFs | Could not download them in this environment. Pages fall back to a text logo | Copy `/images/`, `/files/` and `favicon.ico` from the live server |
 | Real phones and screen readers | Emulated only | Test on one iPhone and one Android phone, and with VoiceOver or NVDA |
 | Testing with disabled users | Not done | Recommended |
@@ -61,8 +61,9 @@ Latest results: **15/15 handler tests passed. 62/62 browser checks passed.** Ful
 |---|---|---|---|
 | B1 | Privacy notice: processors, retention, transfers, log retention, approval date (`privacy-review`) | Director / adviser | Fill the `[TBC]` items in `src/pages/privacy-policy.html`, then approve |
 | B2 | VAT status (`vat-status`) | Director | Add the number to `src/config.json` if registered, then approve |
-| B3 | Live form delivery tested on the server (`lead-routing`) | Developer | Follow section 5 of `06-sitemap-seo-lead-routing.md` |
+| B3 | Live form delivery tested on the server (`lead-routing`) | Developer | `sudo setup.sh test-forms YOUR-EMAIL` on the server (`docs/15`, step 4), then the director confirms the inboxes |
 | B4 | **Nurse agency registration in Scotland (Care Inspectorate) and Northern Ireland (RQIA)** (sections 4.1 and 4.3a of the compliance checklist) | Director | UK-wide coverage is now claimed for care staff. If nurses are supplied in either nation, registration must be confirmed. The site hides any claim to supply nurses there until then |
+| B6 | Upload the renewed Cyber Essentials certificate as `/files/cyber-essentials-certificate.pdf` | Director / developer | The new compliance page links to it. `switch-live` and the smoke test both flag it until it is there |
 | B5 | Fix the live site's 404s now (`try_files` one-liner, `docs/15-aws-ec2-launch.md` step 0) | Developer | Not a blocker for the new site, but the current site is losing enquiries today |
 
 ## 4. Approvals that add content back (optional for launch)
@@ -72,19 +73,20 @@ The site can launch without these. Each approval adds the matching content back.
 Highest value first:
 1. ~~`h24`~~ **approved** 25 November 2026 (director confirmation). ~~`coverage`~~ **approved** (UK-wide, director confirmation)
 2. ~~`frameworks`, `cyber`, `clients`, `t-*`, `pay-weekly`, `uniform`, `training-free`, `referral`, `dbs-help`~~ **approved** 25 November 2026 (director confirmation). Keep the award letters, the renewed Cyber Essentials certificate and the written consents on file.
-3. `vetting`: restores the vetting table and check lists (12 places)
+3. `vetting`: restores the vetting table and check lists (8 places). The single biggest trust gap for care home buyers. See [`16-director-sign-off.md`](16-director-sign-off.md), Part B
 4. `nhs-supply`: the NHS and hospitals page. Being on a framework is not the same as supplying the NHS today, so this needs its own confirmation.
 5. ~~`perm-process`~~, ~~`sponsor`~~: **not offered** (director, 25 November 2026). Keep off the site.
 
-## 5. Go-live steps (AWS EC2)
+## 5. Go-live steps (existing AWS EC2 server)
 
-The full, tested procedure is in [`15-aws-ec2-launch.md`](15-aws-ec2-launch.md). In short:
+The full, tested procedure is in [`15-aws-ec2-launch.md`](15-aws-ec2-launch.md). Sign-off items are in [`16-director-sign-off.md`](16-director-sign-off.md). No DNS change and no new certificate are needed. In short:
 
-1. Create the EC2 server in London, attach an Elastic IP, add the `staging` DNS record
-2. `deploy/ec2/deploy.sh bootstrap`, then the staging password and certificate (`setup.sh`)
-3. Fill in `/etc/aviteus/lead-handler.env`, start the handler, copy the old `/files/` folder
-4. `deploy/ec2/deploy.sh staging`, send one real enquiry per form: this clears B3
-5. Once B1 and B2 are approved: `deploy/ec2/deploy.sh live` (refuses while any blocker is open)
-6. Point DNS at EC2, `setup.sh cert live`, then `deploy/ec2/smoke-test.sh live` (all checks must pass)
-7. Search Console and Bing Webmaster Tools: submit the sitemap, inspect the key pages
-8. Watch `journalctl -u aviteus-leads` and the inbox for the first week
+1. Today: the `try_files` fix on the old site (B5)
+2. `deploy/ec2/deploy.sh inspect`: read-only report of what the server runs
+3. `deploy/ec2/deploy.sh bootstrap`: installs alongside the old site, nothing visible changes
+4. Fill in `/etc/aviteus/lead-handler.env`, `setup.sh handler`, then `setup.sh test-forms`: this clears B3
+5. Once B1 and B2 are approved: `deploy/ec2/deploy.sh live` uploads the new site (still not visible)
+6. Upload the renewed Cyber Essentials certificate (B6)
+7. `setup.sh switch-live`, then `deploy/ec2/smoke-test.sh live` (all checks must pass). `setup.sh switch-back` undoes it in seconds
+8. Search Console and Bing Webmaster Tools: submit the sitemap, inspect the key pages
+9. Watch `journalctl -u aviteus-leads` and the inbox for the first week

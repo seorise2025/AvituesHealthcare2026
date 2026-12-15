@@ -5,6 +5,7 @@
 #   sudo /opt/aviteus/deploy/ec2/release.sh activate live|staging < site.tar.gz
 #   sudo /opt/aviteus/deploy/ec2/release.sh rollback live|staging
 #   sudo /opt/aviteus/deploy/ec2/release.sh list
+#   sudo /opt/aviteus/deploy/ec2/release.sh indexnow     (tell Bing and others the live pages changed)
 #
 # Each release is a new folder. The switch is one atomic symlink change, so visitors
 # never see a half-uploaded site, and rollback takes a second.
@@ -38,15 +39,22 @@ check_build() {
 indexnow() {
     # Tell Bing (and the other IndexNow engines) the pages changed. Bing's index feeds Copilot
     # and is one of the sources behind ChatGPT search. Google ignores IndexNow; it reads the sitemap.
-    local dir=$1 keyfile=/etc/aviteus/indexnow.key key urls
+    local dir=$1 key urls
     [ -n "${AVITEUS_NO_INDEXNOW:-}" ] && { echo "  IndexNow skipped"; return 0; }
-    [ -f "$keyfile" ] || { key=$(head -c 16 /dev/urandom | od -An -tx1 | tr -d ' \n'); echo "$key" > "$keyfile"; chmod 644 "$keyfile"; }
-    key=$(cat "$keyfile")
-    echo "$key" > "$dir/$key.txt"
+    key=$(indexnow_key "$dir")
     urls=$(grep -o '<loc>[^<]*</loc>' "$dir/sitemap.xml" | sed 's/<[^>]*>//g' | python3 -c 'import json,sys; print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
     curl -s --max-time 10 -o /dev/null -w "  IndexNow: HTTP %{http_code}\n" -H 'Content-Type: application/json; charset=utf-8' \
         -d "{\"host\":\"$APEX\",\"key\":\"$key\",\"keyLocation\":\"https://$APEX/$key.txt\",\"urlList\":$urls}" \
         https://api.indexnow.org/indexnow || echo "  IndexNow ping failed (not a problem; the sitemap still works)"
+}
+
+# The IndexNow key file must sit in the site root so Bing can confirm the ping is ours.
+indexnow_key() {
+    local dir=$1 keyfile=/etc/aviteus/indexnow.key key
+    [ -f "$keyfile" ] || { key=$(head -c 16 /dev/urandom | od -An -tx1 | tr -d ' \n'); echo "$key" > "$keyfile"; chmod 644 "$keyfile"; }
+    key=$(cat "$keyfile")
+    echo "$key" > "$dir/$key.txt"; chmod 644 "$dir/$key.txt"
+    echo "$key"
 }
 
 cmd_activate() {
@@ -65,6 +73,13 @@ cmd_activate() {
     ln -sfn "$new" "$link.tmp" && mv -Tf "$link.tmp" "$link"
     echo "  $stage now serves $id"
 
+    if [ "$stage" = live ] && [ ! -e /etc/nginx/sites-enabled/aviteus-site.conf ]; then
+        # First upload on a server that still runs the old site: nothing to check or announce yet.
+        indexnow_key "$new" >/dev/null
+        echo "  uploaded. The old site is still what visitors see. When ready: sudo setup.sh switch-live"
+        prune "$stage"; return 0
+    fi
+
     # Check the new release answers before calling it done; roll back if not.
     local code
     code=$(curl -s -k --noproxy '*' --max-time 10 -o /dev/null -w '%{http_code}' --resolve "$host:443:127.0.0.1" "https://$host/" -u "${SMOKE_AUTH:-x:x}" || true)
@@ -73,7 +88,11 @@ cmd_activate() {
     fi
     echo "  home page check: HTTP $code"
     if [ "$stage" = live ]; then indexnow "$new"; fi
+    prune "$stage"
+}
 
+prune() {
+    local stage=$1
     # Keep the newest $KEEP releases of this stage (and whatever is live).
     ls -1dt "$WEB/releases/$stage-"* 2>/dev/null | tail -n +$((KEEP + 1)) | while read -r old; do
         [ "$(readlink -f "$WEB/current")" = "$old" ] || [ "$(readlink -f "$WEB/staging")" = "$old" ] || rm -rf "$old"
@@ -98,5 +117,6 @@ case "${1:-}" in
     activate) cmd_activate "${2:-}" ;;
     rollback) cmd_rollback "${2:-}" ;;
     list)     cmd_list ;;
+    indexnow) indexnow "$(readlink -f "$WEB/current")" ;;
     *) sed -n '2,9p' "$0"; exit 1 ;;
 esac
