@@ -11,7 +11,7 @@ Audit date: 1 December 2026. Crawled the built site (`dist/qa`, production rules
 | Meta descriptions | All present and unique on indexable pages, 112 to 156 characters |
 | H1 | Exactly one on every page. No skipped heading levels |
 | Broken internal links | 0 |
-| Redirect chains | 0 (13 old-URL redirects in `deploy/nginx.conf`, all single hop) |
+| Redirect chains | 0 (13 old-URL redirects in `deploy/nginx/snippets/aviteus-site.conf`, all single hop) |
 | Core Web Vitals (lab, Lighthouse 12.2.1, mobile throttling) | LCP 2.0 s, CLS 0, TBT 0 ms on 5 key pages. Performance 99, Accessibility 100 |
 | **React app for Lovable** | **Critical: sends an empty `<div id="root"></div>`. No headings, no text, no links without JavaScript.** AI crawlers that do not run JavaScript see nothing |
 | Thin pages (under 300 words of main content) | 7: About, Compliance, Contact, Roles, Registered nurse, Mental health, Guides hub |

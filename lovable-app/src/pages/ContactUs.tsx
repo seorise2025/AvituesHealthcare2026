@@ -145,6 +145,7 @@ export default function ContactUs() {
               <li><Link to="/about-us/">About Aviteus Healthcare</Link></li>
               <li><Link to="/request-staff/">Request staff online</Link></li>
               <li><Link to="/candidates/register/">Register for care work</Link></li>
+              <li><Link to="/accessibility/">Accessibility statement</Link></li>
             </ul>
           </nav>
         </div>

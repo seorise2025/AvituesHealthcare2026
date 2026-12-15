@@ -9,7 +9,7 @@ A complete lead-generation website for [aviteushealthcare.co.uk](https://aviteus
 | Folder | What it is | Use it for |
 |---|---|---|
 | [`lovable-app/`](lovable-app/README.md) | **React app (Vite, TypeScript, React Router)** with live forms and a Lovable Cloud backend. 47 browser checks and 7 backend tests pass. | **Moving to Lovable through GitHub.** Start with its README. |
-| `src/`, `build.py`, `server/` | Static HTML build with the Python lead handler | Hosting on your own server with nginx |
+| `src/`, `build.py`, `server/`, `deploy/` | Static HTML build with the Python lead handler, nginx config and EC2 scripts | **Hosting on AWS EC2 (the chosen route).** Start with [`docs/15-aws-ec2-launch.md`](docs/15-aws-ec2-launch.md). |
 
 The React pages are generated from the static build by `tools/html_to_react.py`, so both carry the same approved copy. Once the site lives in Lovable, edit `lovable-app/src/pages/*.tsx` directly.
 
@@ -22,6 +22,7 @@ The React pages are generated from the static build by `tools/html_to_react.py`,
 | [`docs/seo-metadata-table.md`](docs/seo-metadata-table.md) | Every page's title and meta description (generated) |
 | [`docs/07-compliance-checklist.md`](docs/07-compliance-checklist.md) | UK requirements with official sources, how each is handled, what needs sign-off |
 | [`docs/04-claims-register.md`](docs/04-claims-register.md) | Every claim that needs evidence, its owner and where it appears (generated) |
+| [`docs/15-aws-ec2-launch.md`](docs/15-aws-ec2-launch.md) | **AWS EC2 launch, step by step:** server, DNS, HTTPS, email, staging, go-live, rollback, UK SEO checks |
 | [`docs/08-launch-checklist.md`](docs/08-launch-checklist.md) | What passed, what is untested, what blocks publication |
 | [`docs/test-results.json`](docs/test-results.json) | Latest browser test output |
 | [`docs/02-design-system.md`](docs/02-design-system.md) | Logo, colours, type, components, accessibility |
@@ -89,11 +90,11 @@ src/claims.json   claims register (approvals)
 src/config.json   verified business details, analytics switch
 static/           CSS, JS, self-hosted fonts, robots.txt
 server/           lead handler (Python standard library) + env template
-deploy/           nginx config, systemd service and timer
+deploy/           nginx config, systemd service and timer, deploy/ec2/ scripts for AWS EC2
 tests/            handler tests, browser tests, test SMTP and webhook
 tools/report.py   generates the claims register and SEO table
 ```
 
 ## Fix the live site today
 
-The current site's menu links return 404 because nginx does not look for the `.html` files. Add `try_files $uri $uri.html $uri/ =404;` to its `location /` block. See the top of `deploy/nginx.conf`.
+The current site's menu links return 404 because nginx does not look for the `.html` files. Add `try_files $uri $uri.html $uri/ =404;` to its `location /` block. See step 0 of `docs/15-aws-ec2-launch.md`.

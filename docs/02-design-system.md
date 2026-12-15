@@ -20,7 +20,7 @@ Source of truth for code: `site/assets/css/styles.css` (section 1, Tokens).
 ## 1. Logo
 
 - Keep the current logo file: `https://aviteushealthcare.co.uk/images/logo.png`. Copy it to `site/images/logo.png` before launch. The template already points there.
-- Until the file is in place, `main.js` swaps in a text wordmark ("Aviteus **Healthcare**") so nothing looks broken. No inline scripts are used, so the strict Content Security Policy in `deploy/nginx.conf` works.
+- Until the file is in place, `main.js` swaps in a text wordmark ("Aviteus **Healthcare**") so nothing looks broken. No inline scripts are used, so the strict Content Security Policy in `deploy/nginx/snippets/aviteus-headers.conf` works.
 - **Ask the client for:** the original vector file (SVG, AI or EPS), a white version for the dark footer, and a square icon for the favicon and social profiles. A PNG alone will blur on high-resolution screens.
 - Clear space: at least the height of the "A" on every side.
 - Minimum size: 120px wide on screen.

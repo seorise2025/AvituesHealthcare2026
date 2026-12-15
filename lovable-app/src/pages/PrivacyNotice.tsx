@@ -67,7 +67,7 @@ export default function PrivacyNotice() {
                   <td>Any page</td>
                   <td>Your IP address, the page requested and your browser type, in our web server's logs</td>
                   <td>To keep the website secure and fix faults</td>
-                  <td>Legitimate interests (keeping our services secure). Logs are kept for{" "}<span className="tbc">[TBC: for example 30 days]</span></td>
+                  <td>Legitimate interests (keeping our services secure). Logs are kept for 30 days, then deleted automatically</td>
                 </tr>
                 <tr>
                   <td>Any form</td>
@@ -84,7 +84,7 @@ export default function PrivacyNotice() {
           <h2>Who we share it with</h2>
           <p>We do not sell your information. We use these service providers to run our website and handle enquiries. They act on our instructions:</p>
           <ul>
-            <li>Website hosting:{" "}<span className="tbc">[TBC: hosting provider and location]</span></li>
+            <li>Website hosting and storage of form submissions: Amazon Web Services (AWS), on servers in London, UK. Backups of the server are kept for 7 days.</li>
             <li>Email delivery:{" "}<span className="tbc">[TBC: email provider and location]</span></li>
             <li>Customer and candidate records:{" "}<span className="tbc">[TBC: CRM or applicant system provider and location]</span></li>
           </ul>

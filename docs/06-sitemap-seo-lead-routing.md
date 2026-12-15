@@ -54,7 +54,7 @@ Status: **Live** = built and in the production build today. **Gated** = built, b
 | Item | How it is done |
 |---|---|
 | Titles and descriptions | Unique per page. Full table: [`seo-metadata-table.md`](seo-metadata-table.md), generated from the source by `tools/report.py` |
-| URLs | Lower case, hyphens, trailing slash. Old URLs 301 to new ones (`deploy/nginx.conf`) |
+| URLs | Lower case, hyphens, trailing slash. Old URLs 301 to new ones (`deploy/nginx/snippets/aviteus-site.conf`) |
 | Headings | One H1 per page (tested on every page) |
 | Canonical | Every page points to `https://aviteushealthcare.co.uk` + its path |
 | Robots | Production: `index,follow`, except thank-you, problem, timesheet and 404 pages (`noindex`). **Staging preview and QA builds: every page `noindex,nofollow`, and robots.txt blocks everything** |
@@ -105,5 +105,5 @@ POST /api/enquiry  ── nginx (rate limit 6/min/IP) ──►  server/lead_han
 3. `python3 server/lead_handler.py --check-config` must say "Configuration looks complete."
 4. Install `deploy/aviteus-leads.service` and the maintenance timer. Enable both.
 5. Build: `python3 build.py --mode production`. Upload `dist/production/` to `/var/www/aviteus/current/`. Keep the old `/files/` and `/images/` folders.
-6. Install `deploy/nginx.conf`, run `nginx -t` and reload.
+6. Install the nginx config with `deploy/ec2/setup.sh` (see `docs/15-aws-ec2-launch.md`).
 7. Send a real test through each form. Check the inbox, the CRM and the confirmation email. Then approve the `lead-routing` claim.

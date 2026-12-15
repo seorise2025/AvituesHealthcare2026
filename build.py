@@ -42,6 +42,7 @@ requires: claim-id         (optional: page only built if the claim is approved)
 -->
 """
 import argparse
+import hashlib
 import html
 import json
 import os
@@ -339,6 +340,13 @@ def build(mode, qa=False, claims_path=None, config_path=None, out=None):
         shutil.rmtree(out_dir)
     shutil.copytree(STATIC, out_dir)
 
+    # Cache busting: CSS and JS URLs carry a short content hash, so the server can
+    # cache them for a year and visitors still get a new file the moment it changes.
+    versioned = {}
+    for rel in ("assets/css/styles.css", "assets/js/main.js"):
+        with open(os.path.join(out_dir, rel), "rb") as fh:
+            versioned["/" + rel] = "/" + rel + "?v=" + hashlib.sha256(fh.read()).hexdigest()[:10]
+
     partials = {n: read(os.path.join(SRC, "partials", n + ".html")) for n in ("head", "header", "footer", "consent")}
     pages = []
     for dirpath, _, files in os.walk(os.path.join(SRC, "pages")):
@@ -390,7 +398,13 @@ def build(mode, qa=False, claims_path=None, config_path=None, out=None):
                "analytics_meta": f'<meta name="ga4-id" content="{html.escape(analytics)}">' if analytics else ""}
         for k, v in rep.items():
             h = h.replace("{{" + k + "}}", v)
+        if mode != "preview":
+            # The review banner is for the client preview only. Hidden text is still read by
+            # search engines and AI crawlers, so it must not exist in QA or production HTML.
+            h = re.sub(r'<div class="review-banner"[^>]*>.*?</div>\n?', "", h, flags=re.S)
         page_html = h + doc
+        for plain, tagged in versioned.items():
+            page_html = page_html.replace(f'"{plain}"', f'"{tagged}"')
 
         left = re.findall(r"\{\{[^}]+\}\}", page_html)
         if left:

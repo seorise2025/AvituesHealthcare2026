@@ -16,7 +16,7 @@ Confidence tags used throughout:
 ## 1. The hard truths first
 
 1. **The live site is broken today, and it is a 10-minute fix.** [Certain]
-   Every menu link (`/about-us`, `/contact-us`, `/candidates`, `/clients`, `/services`) returns an nginx 404. The pages are not gone. They load at `/about-us.html`, `/contact-us.html` and so on. The site is a Next.js static export, and nginx is not told to try the `.html` file. One line fixes it: `try_files $uri $uri.html $uri/ =404;` (see `nginx.conf.example`).
+   Every menu link (`/about-us`, `/contact-us`, `/candidates`, `/clients`, `/services`) returns an nginx 404. The pages are not gone. They load at `/about-us.html`, `/contact-us.html` and so on. The site is a Next.js static export, and nginx is not told to try the `.html` file. One line fixes it: `try_files $uri $uri.html $uri/ =404;` (see `docs/15-aws-ec2-launch.md`, step 0).
    **Do this before anything else.** Every day it stays broken, every employer who clicks "Contact" or "Book Now" hits a dead end.
 
 2. **The report got this wrong.** It said "5 of 6 URLs return 404" and treated the pages as missing. They exist. That changes the plan: we redirect old URLs to new ones, we do not "restore" anything.
@@ -206,7 +206,7 @@ Phase 2 (only with proof):
 
 Ubersuggest showed all six ranking keywords on an `http://` URL variant. [Certain] Force one https host.
 
-All rules are ready in `nginx.conf.example`.
+All rules are ready in `deploy/nginx/snippets/aviteus-site.conf`.
 
 ---
 

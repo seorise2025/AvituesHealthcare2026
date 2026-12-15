@@ -931,8 +931,8 @@
   ]
  },
  "/hire-staff/nursing-staff/": {
-  "title": "Nursing Agency: RGN, RMN & RNLD Nurses | Aviteus",
-  "description": "Agency RGN, RMN and RNLD nurses for nursing homes, mental health and learning disability services. Request a nurse online or call 020 3488 8172.",
+  "title": "Nursing Agency in London | RGN, RMN & RNLD | Aviteus",
+  "description": "Agency RGN, RMN and RNLD nurses for care homes and mental health services in London and across England. Based in Harrow. Call 020 3488 8172.",
   "noindex": false,
   "jsonLd": [
    {
@@ -1066,8 +1066,8 @@
       "@type": "FAQPage",
       "@id": "https://aviteushealthcare.co.uk/hire-staff/nursing-staff/#webpage",
       "url": "https://aviteushealthcare.co.uk/hire-staff/nursing-staff/",
-      "name": "Nursing Agency: RGN, RMN & RNLD Nurses | Aviteus",
-      "description": "Agency RGN, RMN and RNLD nurses for nursing homes, mental health and learning disability services. Request a nurse online or call 020 3488 8172.",
+      "name": "Nursing Agency in London | RGN, RMN & RNLD | Aviteus",
+      "description": "Agency RGN, RMN and RNLD nurses for care homes and mental health services in London and across England. Based in Harrow. Call 020 3488 8172.",
       "inLanguage": "en-GB",
       "isPartOf": {
        "@id": "https://aviteushealthcare.co.uk/#website"
@@ -1159,7 +1159,7 @@
       "@id": "https://aviteushealthcare.co.uk/hire-staff/nursing-staff/#service",
       "name": "Agency nurses (RGN, RMN, RNLD)",
       "serviceType": "Agency nursing",
-      "description": "Agency RGN, RMN and RNLD nurses for nursing homes, mental health and learning disability services. Request a nurse online or call 020 3488 8172.",
+      "description": "Agency RGN, RMN and RNLD nurses for care homes and mental health services in London and across England. Based in Harrow. Call 020 3488 8172.",
       "provider": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
@@ -6212,7 +6212,7 @@
  },
  "/resources/agency-vs-bank-vs-permanent-staff/": {
   "title": "Agency vs Bank vs Permanent Care Staff | Aviteus",
-  "description": "Agency, bank or permanent staff for your care service? A side-by-side comparison of cost, speed, continuity and rules, with the 12-week agency worker rule explained.",
+  "description": "Agency, bank or permanent staff for your care service? Cost, speed, continuity and the rules side by side, including the 12-week agency worker rule.",
   "noindex": false,
   "jsonLd": [
    {
@@ -6347,7 +6347,7 @@
       "@id": "https://aviteushealthcare.co.uk/resources/agency-vs-bank-vs-permanent-staff/#webpage",
       "url": "https://aviteushealthcare.co.uk/resources/agency-vs-bank-vs-permanent-staff/",
       "name": "Agency vs Bank vs Permanent Care Staff | Aviteus",
-      "description": "Agency, bank or permanent staff for your care service? A side-by-side comparison of cost, speed, continuity and rules, with the 12-week agency worker rule explained.",
+      "description": "Agency, bank or permanent staff for your care service? Cost, speed, continuity and the rules side by side, including the 12-week agency worker rule.",
       "inLanguage": "en-GB",
       "isPartOf": {
        "@id": "https://aviteushealthcare.co.uk/#website"
@@ -6425,7 +6425,7 @@
       "@type": "Article",
       "@id": "https://aviteushealthcare.co.uk/resources/agency-vs-bank-vs-permanent-staff/#article",
       "headline": "Agency, bank or permanent staff: which is right for your service?",
-      "description": "Agency, bank or permanent staff for your care service? A side-by-side comparison of cost, speed, continuity and rules, with the 12-week agency worker rule explained.",
+      "description": "Agency, bank or permanent staff for your care service? Cost, speed, continuity and the rules side by side, including the 12-week agency worker rule.",
       "author": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
@@ -6448,7 +6448,7 @@
  },
  "/resources/agency-staff-costs/": {
   "title": "What Agency Care Staff Cost and Why | Aviteus",
-  "description": "What goes into an agency care worker's hourly rate: pay, holiday pay, National Insurance, pension and agency costs, with the official 2026 figures and ways to cut spend.",
+  "description": "What makes up an agency care worker's hourly rate: pay, holiday pay, National Insurance, pension and agency costs, with 2026 figures and ways to cut spend.",
   "noindex": false,
   "jsonLd": [
    {
@@ -6583,7 +6583,7 @@
       "@id": "https://aviteushealthcare.co.uk/resources/agency-staff-costs/#webpage",
       "url": "https://aviteushealthcare.co.uk/resources/agency-staff-costs/",
       "name": "What Agency Care Staff Cost and Why | Aviteus",
-      "description": "What goes into an agency care worker's hourly rate: pay, holiday pay, National Insurance, pension and agency costs, with the official 2026 figures and ways to cut spend.",
+      "description": "What makes up an agency care worker's hourly rate: pay, holiday pay, National Insurance, pension and agency costs, with 2026 figures and ways to cut spend.",
       "inLanguage": "en-GB",
       "isPartOf": {
        "@id": "https://aviteushealthcare.co.uk/#website"
@@ -6661,7 +6661,7 @@
       "@type": "Article",
       "@id": "https://aviteushealthcare.co.uk/resources/agency-staff-costs/#article",
       "headline": "What agency care staff cost, and what drives the price",
-      "description": "What goes into an agency care worker's hourly rate: pay, holiday pay, National Insurance, pension and agency costs, with the official 2026 figures and ways to cut spend.",
+      "description": "What makes up an agency care worker's hourly rate: pay, holiday pay, National Insurance, pension and agency costs, with 2026 figures and ways to cut spend.",
       "author": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
@@ -6920,7 +6920,7 @@
  },
  "/resources/become-agency-healthcare-assistant/": {
   "title": "How to Become an Agency HCA in the UK | Aviteus",
-  "description": "The steps to becoming an agency healthcare assistant in the UK: right to work, experience, documents, checks and training, plus pay rules and HCA vs support worker.",
+  "description": "How to become an agency healthcare assistant in the UK: right to work, experience, documents, checks and training, plus your pay and holiday rights.",
   "noindex": false,
   "jsonLd": [
    {
@@ -7055,7 +7055,7 @@
       "@id": "https://aviteushealthcare.co.uk/resources/become-agency-healthcare-assistant/#webpage",
       "url": "https://aviteushealthcare.co.uk/resources/become-agency-healthcare-assistant/",
       "name": "How to Become an Agency HCA in the UK | Aviteus",
-      "description": "The steps to becoming an agency healthcare assistant in the UK: right to work, experience, documents, checks and training, plus pay rules and HCA vs support worker.",
+      "description": "How to become an agency healthcare assistant in the UK: right to work, experience, documents, checks and training, plus your pay and holiday rights.",
       "inLanguage": "en-GB",
       "isPartOf": {
        "@id": "https://aviteushealthcare.co.uk/#website"
@@ -7133,7 +7133,7 @@
       "@type": "Article",
       "@id": "https://aviteushealthcare.co.uk/resources/become-agency-healthcare-assistant/#article",
       "headline": "How to become an agency healthcare assistant in the UK",
-      "description": "The steps to becoming an agency healthcare assistant in the UK: right to work, experience, documents, checks and training, plus pay rules and HCA vs support worker.",
+      "description": "How to become an agency healthcare assistant in the UK: right to work, experience, documents, checks and training, plus your pay and holiday rights.",
       "author": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
@@ -7154,7 +7154,7 @@
       "@type": "HowTo",
       "@id": "https://aviteushealthcare.co.uk/resources/become-agency-healthcare-assistant/#howto",
       "name": "How to become an agency healthcare assistant in the UK",
-      "description": "The steps to becoming an agency healthcare assistant in the UK: right to work, experience, documents, checks and training, plus pay rules and HCA vs support worker.",
+      "description": "How to become an agency healthcare assistant in the UK: right to work, experience, documents, checks and training, plus your pay and holiday rights.",
       "step": [
        {
         "@type": "HowToStep",
