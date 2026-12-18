@@ -2231,7 +2231,7 @@
       "publisher": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-15",
       "mainEntity": [
        {
         "@type": "Question",
@@ -2447,7 +2447,7 @@
       "publisher": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-15",
       "mainEntity": [
        {
         "@type": "Question",
@@ -3038,7 +3038,7 @@
       "publisher": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-15",
       "breadcrumb": {
        "@id": "https://aviteushealthcare.co.uk/jobs/#breadcrumb"
       }
@@ -3248,7 +3248,7 @@
       "publisher": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-15",
       "mainEntity": [
        {
         "@type": "Question",
@@ -3470,7 +3470,7 @@
       "publisher": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-15",
       "mainEntity": [
        {
         "@type": "Question",
@@ -3700,7 +3700,7 @@
       "publisher": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-15",
       "mainEntity": [
        {
         "@type": "Question",
@@ -3922,7 +3922,7 @@
       "publisher": {
        "@id": "https://aviteushealthcare.co.uk/#organisation"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-15",
       "breadcrumb": {
        "@id": "https://aviteushealthcare.co.uk/about-us/#breadcrumb"
       }

@@ -36,7 +36,9 @@ The footer must show the VAT number if the company is VAT registered.
 
 Done on the server, not by the director. `setup.sh test-forms` sends three labelled tests (see `docs/15`, step 4). The director confirms the three emails arrived in the right inboxes.
 
-**Evidence to record:** "Tested [date]: staff request to [inbox], registration to [inbox], contact to [inbox]. Confirmations received."
+All three forms go to **vikas@aviteushealthcare.co.uk**. Run the test with a different address (for example your own) so the visitor confirmations arrive somewhere else and both sides can be checked.
+
+**Evidence to record:** "Tested [date]: staff request, registration and contact all reached vikas@aviteushealthcare.co.uk, not in junk. Confirmations received."
 
 ## Part B. Does not block launch
 

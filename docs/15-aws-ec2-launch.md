@@ -107,7 +107,7 @@ On the server:
 sudo nano /etc/aviteus/lead-handler.env
 ```
 
-Fill in the inboxes, the SMTP details and the retention period. Put any comment on its own line: systemd reads a comment after a value as part of the value.
+Fill in the SMTP details. The inboxes are already set: every form goes to **vikas@aviteushealthcare.co.uk** (director's instruction, 18 December 2026). To add a second inbox later, add it after a comma on the same line. Put any comment on its own line: systemd reads a comment after a value as part of the value.
 
 ```bash
 sudo /opt/aviteus/deploy/ec2/setup.sh handler

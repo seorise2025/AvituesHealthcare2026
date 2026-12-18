@@ -152,6 +152,8 @@ cmd_handler() {
     systemctl enable --now aviteus-leads.service aviteus-leads-maintenance.timer
     systemctl restart aviteus-leads.service
     sleep 1
+    echo "  Form enquiries go to:"
+    grep -E '^LEAD_TO_(EMPLOYER|CANDIDATE|GENERAL)=' "$ENV_FILE" | sed 's/^LEAD_TO_EMPLOYER=/    staff requests:  /; s/^LEAD_TO_CANDIDATE=/    registrations:   /; s/^LEAD_TO_GENERAL=/    contact form:    /'
     curl -sf --max-time 5 http://127.0.0.1:8081/api/health >/dev/null && echo "  form handler is running" \
         || { journalctl -u aviteus-leads -n 20 --no-pager; exit 1; }
 }
